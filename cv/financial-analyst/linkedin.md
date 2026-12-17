@@ -24,7 +24,7 @@ Credentials: Advanced Financial Modeler (AFM) (Financial Modeling Institute), Ce
 • Run monthly balance confirmations with major suppliers and reconcile ledger differences before any payment is released.
 • Calculate and post monthly accruals, prepayments (rent, software subscriptions) and recurring contract payments for an accurate close.
 
-### Founder & Lead Instructor, Modeller Hub (Apr 2026 – Present)
+### Founder, Lead AFM Instructor & Subject Matter Expert, Modeller Hub (Jan 2026 – Present)
 
 • Founded and teach an 8-week AFM exam-prep course built on the Financial Modeling Institute (FMI) standard.
 • Build the model live in Excel; students rebuild each schedule and pass my weekly review before moving on.
