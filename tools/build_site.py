@@ -161,6 +161,7 @@ def page(title, body, depth=0, current="", desc="", ar_href=None):
 
 
 FOOT = ""
+PERSON = {}
 REDIRECTS = {"portfolio.html": "models.html", "library.html": "models.html", "quotes.html": "index.html", "community.html": "index.html", "about_vimeo.html": "about.html"}
 
 
@@ -176,6 +177,7 @@ def build():
     global FOOT
     profile, cases, practice = load()
     p = profile["person"]
+    PERSON.update(p)
     FOOT = f"""<footer><div class="w"><div><div class="brand" style="font-size:26px">Tarig Salah<b>.</b></div>
 <small>Financial modeller · {e(p['location'])}</small></div>
 <div><p>{e(p['email'])}<br>{e(p['phone'])}</p><p><a href="{e(p['linkedin'])}">{e(p['linkedin_label'])}</a></p></div></div></footer>"""
@@ -242,6 +244,8 @@ def build():
         dl = []
         if c["downloads"].get("pdf"):
             dl.append(f'<a class="btn" href="../{e(c["downloads"]["pdf"])}">Model printout (PDF)</a>')
+        subj = f"Excel model request: {c['name']}".replace(" ", "%20").replace(":", "%3A")
+        dl.append(f'<a class="btn alt" href="mailto:{e(PERSON["email"])}?subject={subj}">Request the Excel file</a>')
         if c["downloads"].get("video"):
             dl.append(f'<a class="btn alt" href="{e(c["downloads"]["video"])}">Video walkthrough</a>')
         npass = sum(1 for k in c["checks"] if k["status"] == "pass")
@@ -260,7 +264,7 @@ def build():
 {log}<section style="padding-top:0"><div class="w"><h2>Outputs</h2><div class="scroll"><table><thead><tr><th></th><th>Case</th>{"".join(f'<th class="n">{y}{"F" if y in c["forecast"] else "A"}</th>' for y in yrs)}</tr></thead><tbody>{trows}</tbody></table></div>
 <p class="meta" style="margin-top:8px">{e(c['units'])}. A = actual, F = forecast.</p></div></section>
 <section style="padding-top:0"><div class="w two"><div><h2>What I'd improve</h2><p>{e(c['improve'])}</p></div>
-<div><h2>Files</h2><div class="row">{"".join(dl)}</div><p class="meta" style="margin-top:12px">Built {e(c['built'])}.</p></div></div></section>"""
+<div><h2>Files</h2><div class="row">{"".join(dl)}</div><p class="meta" style="margin-top:12px">Built {e(c['built'])}. The PDF printout is open to all; the working Excel file is shared on request ({e(PERSON["email"])}).</p></div></div></section>"""
         (OUT / "models" / f"{c['slug']}.html").write_text(page(f"{c['name']} · Tarig Salah", body, depth=1, current="Models", desc=c["question"]), encoding="utf-8")
 
     t = profile["targets"][profile["default_target"]]
