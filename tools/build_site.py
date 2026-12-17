@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the portfolio website from data/profile.json and data/models/*.json.
 
-Usage:  python3 tools/build_site.py   ->  writes site/
+Usage:  python3 tools/build_site.py   ->  writes index.html, models.html, about.html, models/ at the repo root
 
 Add a model: copy data/models/henderson-manufacture.json, fill it in, rebuild.
 Practice models without a case study yet come from models.json.
@@ -12,7 +12,7 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "site"
+OUT = ROOT  # GitHub Pages serves the repository root
 e = html.escape
 SCEN = [("Best", "var(--best)"), ("Base", "var(--ink)"), ("Worse", "var(--worse)")]
 
@@ -140,9 +140,9 @@ ul.f{padding-left:20px;margin:0}ul.f li{margin-bottom:8px}
 """
 
 
-def page(title, body, depth=0, current="", desc=""):
+def page(title, body, depth=0, current="", desc="", ar_href=None):
     up = "../" * depth
-    nav = [("Models", "models.html"), ("About", "about.html"), ("CV", "../cv/financial-modeler/cv.pdf")]
+    nav = [("Models", "models.html"), ("About", "about.html"), ("CV", "cv/financial-modeler/cv.pdf")]
     links = "".join(
         f'<a href="{up}{h}"{" aria-current=page" if l == current else ""}>{l}</a>' for l, h in nav)
     return f"""<!DOCTYPE html>
@@ -154,13 +154,14 @@ def page(title, body, depth=0, current="", desc=""):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{up}assets/site.css"></head><body>
-<header class="top"><div class="w"><a class="brand" href="{up}index.html">Tarig Salah<b>.</b></a><nav>{links}</nav></div></header>
+<header class="top"><div class="w"><a class="brand" href="{up}index.html">Tarig Salah<b>.</b></a><nav>{links}{f'<a href="{up}{ar_href}" lang="ar">العربية</a>' if ar_href else ''}</nav></div></header>
 <main>{body}</main>
 {FOOT.replace("{up}", up)}
 </body></html>"""
 
 
 FOOT = ""
+REDIRECTS = {"portfolio.html": "models.html", "library.html": "models.html", "quotes.html": "index.html", "community.html": "index.html", "about_vimeo.html": "about.html"}
 
 
 def case_card(c, up=""):
@@ -178,14 +179,10 @@ def build():
     FOOT = f"""<footer><div class="w"><div><div class="brand" style="font-size:26px">Tarig Salah<b>.</b></div>
 <small>Financial modeller · {e(p['location'])}</small></div>
 <div><p>{e(p['email'])}<br>{e(p['phone'])}</p><p><a href="{e(p['linkedin'])}">{e(p['linkedin_label'])}</a></p></div></div></footer>"""
-    if OUT.exists():
-        for sub in ["models", "assets"]:
-            shutil.rmtree(OUT / sub, ignore_errors=True)
+    shutil.rmtree(OUT / "models", ignore_errors=True)
     (OUT / "models").mkdir(parents=True, exist_ok=True)
     (OUT / "assets/logos").mkdir(parents=True, exist_ok=True)
     (OUT / "assets/site.css").write_text(CSS.strip(), encoding="utf-8")
-    for f in (ROOT / "assets/logos").glob("*"):
-        shutil.copy(f, OUT / "assets/logos" / f.name)
     if (ROOT / "tarig-profile.jpg").exists():
         shutil.copy(ROOT / "tarig-profile.jpg", OUT / "assets/tarig.jpg")
 
@@ -207,7 +204,7 @@ def build():
     body = f"""<div class="w hero"><div>
 <h1>Financial models that survive a reviewer.</h1>
 <p class="lede">I'm Tarig Salah, an Advanced Financial Modeler (FMI) and CMA based in Riyadh. Every model here is shown the way a reviewer checks it: the question, the structure, the scenarios and the checks it passes.</p>
-<div class="row"><a class="btn" href="models.html">See the models</a><a class="btn alt" href="../cv/financial-modeler/cv.pdf">Download CV</a></div></div>
+<div class="row"><a class="btn" href="models.html">See the models</a><a class="btn alt" href="cv/financial-modeler/cv.pdf">Download CV</a></div></div>
 <div class="fig"><h3>{e(hero['name'])}: {e(hero['headline_chart'])} under three scenarios</h3><p class="note">{e(hero['units'])}, {hero['series']['years'][0]} to {hero['series']['years'][-1]}. A 4% price move separates best from worse.</p>
 {chart(hero, hero['headline_chart'], 330)}</div></div>
 <div class="band"><div class="w">
@@ -224,7 +221,7 @@ def build():
 <div><b>The checks</b><p>Balance, cash, hard-codes and units, each marked pass or flag.</p></div></div></div></section>
 <section style="padding-top:0"><div class="w two"><div><h2>Experience</h2><div class="jobs">{jobs}</div></div>
 <div><h2>Credentials</h2><div class="creds">{credhtml}</div></div></div></section>"""
-    (OUT / "index.html").write_text(page("Tarig Salah, financial modeller", body, desc="Financial model case studies by Tarig Salah, AFM and CMA, Riyadh."), encoding="utf-8")
+    (OUT / "index.html").write_text(page("Tarig Salah, financial modeller", body, ar_href="ar/index.html", desc="Financial model case studies by Tarig Salah, AFM and CMA, Riyadh."), encoding="utf-8")
 
     plist = "".join(f"""<div class="pm"><span>{e(m['name'].title())}</span><a href="{e(m['video'].split('?')[0].replace('/embed/', '/watch?v='))}">Walkthrough</a></div>""" for m in practice)
     body = f"""<section><div class="w"><h1>Models</h1><p class="lede">{len(cases)} full case studies and {len(practice)} practice models from FMI exam preparation. Case studies are added as each model passes review.</p>
@@ -270,14 +267,73 @@ def build():
     photo = '<img src="assets/tarig.jpg" alt="Tarig Salah" style="width:100%;border-radius:18px;aspect-ratio:4/5;object-fit:cover">' if (OUT / "assets/tarig.jpg").exists() else ""
     full = "".join(f"""<div class="job">{logo(x)}<div><h3>{e(x['role'])}</h3><div class="meta">{e(x['company'])} · {e(x['location'])} · {e(x['start'])} to {e(x['end'])}</div>
 <ul class="f" style="margin-top:8px">{"".join(f"<li>{e(b)}</li>" for b in x['bullets'])}</ul></div><div></div></div>""" for x in exp)
-    roles = "".join(f'<a class="pm" href="../cv/{k}/cv.pdf"><span>{e(v["title"])}</span><span class="meta">CV · PDF</span></a>' for k, v in profile["targets"].items())
+    roles = "".join(f'<a class="pm" href="cv/{k}/cv.pdf"><span>{e(v["title"])}</span><span class="meta">CV · PDF</span></a>' for k, v in profile["targets"].items())
     body = f"""<section><div class="w hero" style="padding:0"><div><h1>About</h1><p class="lede">{e(t['summary'])}</p>
-<div class="row"><a class="btn" href="../cv/financial-modeler/cv.pdf">Download CV</a><a class="btn alt" href="{e(p['linkedin'])}">LinkedIn</a></div></div><div>{photo}</div></div></section>
+<div class="row"><a class="btn" href="cv/financial-modeler/cv.pdf">Download CV</a><a class="btn alt" href="{e(p['linkedin'])}">LinkedIn</a></div></div><div>{photo}</div></div></section>
 <section style="padding-top:0"><div class="w"><h2>Experience</h2><div class="jobs">{full}</div></div></section>
 <section style="padding-top:0"><div class="w"><h2>Credentials</h2><div class="creds">{credhtml}</div></div></section>
 <section style="padding-top:0"><div class="w"><h2>CV for each role</h2><div class="plist">{roles}</div></div></section>"""
-    (OUT / "about.html").write_text(page("About · Tarig Salah", body, current="About"), encoding="utf-8")
-    print(f"site/ built: {len(cases)} case studies, {len(practice)} practice models")
+    (OUT / "about.html").write_text(page("About · Tarig Salah", body, current="About", ar_href="ar/about.html"), encoding="utf-8")
+    build_ar(profile, cases, exp, creds, total, logo)
+    # old page names keep working
+    for old, new in REDIRECTS.items():
+        (OUT / old).write_text(f'<!DOCTYPE html><meta charset="utf-8"><title>Moved</title><meta http-equiv="refresh" content="0; url={new}"><link rel="canonical" href="{new}"><a href="{new}">This page has moved.</a>', encoding="utf-8")
+    print(f"site built: {len(cases)} case studies, {len(practice)} practice models")
+
+
+def build_ar(profile, cases, exp, creds, total, logo):
+    T = json.loads((ROOT / "data/i18n/ar.json").read_text(encoding="utf-8"))
+    p = profile["person"]
+    (OUT / "ar").mkdir(exist_ok=True)
+
+    def when(x):
+        def d(v):
+            if v == "Present":
+                return T["present"]
+            m, _, y = v.partition(" ")
+            return f"{T['months'].get(m, m)} {y}".strip()
+        return f"{d(x['start'])} {T['to']} {d(x['end'])}"
+
+    def ar_page(title, body, current, en_href):
+        nav = [(T["nav"]["models"], "../models.html", "models"), (T["nav"]["about"], "about.html", "about"), (T["nav"]["cv"], "../cv/financial-modeler/cv.pdf", "cv")]
+        links = "".join(f'<a href="{h}"{" aria-current=page" if k == current else ""}>{e(l)}</a>' for l, h, k in nav)
+        return f"""<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(T['lede'])}">
+<link rel="alternate" hreflang="en" href="../{en_href}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;600&family=Space+Grotesk:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<style>body,h1,h2,h3,.brand,.band b,.steps b,.q{{font-family:"IBM Plex Sans Arabic",Inter,sans-serif}}h1{{line-height:1.25}}h2,h3{{line-height:1.3}}.cred{{border-left:0;border-right:3px solid var(--green);padding:6px 14px 6px 0}}svg{{direction:ltr}}@media(min-width:901px){{.steps div:first-child{{border-radius:0 14px 14px 0}}.steps div:last-child{{border-radius:14px 0 0 14px}}}}</style></head><body>
+<header class="top"><div class="w"><a class="brand" href="index.html">{e(T['name'])}<b>.</b></a><nav>{links}<a href="../{en_href}" lang="en">{e(T['nav']['switch'])}</a></nav></div></header>
+<main>{body}</main>
+<footer><div class="w"><div><div class="brand" style="font-size:26px">{e(T['name'])}<b>.</b></div><small>{e(T['footer_role'])}</small></div>
+<div><p dir="ltr">{e(p['email'])}<br>{e(p['phone'])}</p><p><a href="{e(p['linkedin'])}" dir="ltr">{e(p['linkedin_label'])}</a></p></div></div></footer>
+</body></html>"""
+
+    jobs = "".join(f"""<div class="job">{logo(x, '../')}<div><h3>{e(T['roles'].get(x['role'], x['role']))}</h3><div class="meta">{e(x['company'])} · {e(T['locations'].get(x['location'], x['location']))}</div></div>
+<div class="meta when">{e(when(x))}</div></div>""" for x in exp)
+    credhtml = "".join(f"""<div class="cred"><b dir="ltr">{e(c['name'])}</b><div class="meta">{e(c['issuer'])}</div>{f'<a href="{e(c["url"])}">{e(T["verify"])}</a>' if c.get('url') else ''}</div>""" for c in creds)
+    cards = "".join(f"""<a class="card" href="../models/{c['slug']}.html"><div class="chips"><span class="chip">{e(T['cases'][c['slug']]['sector'])}</span></div>
+<h3>{e(T['cases'][c['slug']]['name'])}</h3><p>{e(T['cases'][c['slug']]['question'])}</p><div class="meta">{e(T['in_english'])}</div></a>""" for c in cases if c['slug'] in T['cases'])
+    hero = cases[0]
+    band = "".join(f"<div><b>{e(a)}</b><span>{e(b)}</span></div>" for a, b in T["band"])
+    steps = "".join(f"<div><b>{e(a)}</b><p>{e(b)}</p></div>" for a, b in T["review_steps"])
+    body = f"""<div class="w hero"><div><h1>{e(T['headline'])}</h1><p class="lede">{e(T['lede'])}</p>
+<div class="row"><a class="btn" href="../models.html">{e(T['see_models'])}</a><a class="btn alt" href="../cv/financial-modeler/cv.pdf">{e(T['download_cv'])}</a></div></div>
+<div class="fig"><h3>{e(T['chart_title'])}</h3><p class="note">{e(T['chart_note'])}</p>{chart(hero, hero['headline_chart'], 330)}</div></div>
+<div class="band"><div class="w">{band}</div></div>
+<section><div class="w"><h2>{e(T['case_studies'])}</h2><div class="cards">{cards}</div><p class="meta" style="margin-top:16px"><a href="../models.html">{e(T['all_models'])} ({total})</a></p></div></section>
+<section style="padding-top:0"><div class="w"><h2>{e(T['review_title'])}</h2><div class="steps">{steps}</div></div></section>
+<section style="padding-top:0"><div class="w two"><div><h2>{e(T['experience'])}</h2><div class="jobs">{jobs}</div></div><div><h2>{e(T['credentials'])}</h2><div class="creds">{credhtml}</div></div></div></section>"""
+    (OUT / "ar/index.html").write_text(ar_page(f"{T['name']}، مُنمذج مالي", body, "", "index.html"), encoding="utf-8")
+    photo = '<img src="../assets/tarig.jpg" alt="" style="width:100%;border-radius:18px;aspect-ratio:4/5;object-fit:cover">'
+    body = f"""<section><div class="w hero" style="padding:0"><div><h1>{e(T['about_title'])}</h1><p class="lede">{e(T['summary'])}</p>
+<div class="row"><a class="btn" href="../cv/financial-modeler/cv.pdf">{e(T['download_cv'])}</a><a class="btn alt" href="{e(p['linkedin'])}">{e(T['linkedin'])}</a></div></div><div>{photo}</div></div></section>
+<section style="padding-top:0"><div class="w"><h2>{e(T['experience'])}</h2><div class="jobs">{jobs}</div></div></section>
+<section style="padding-top:0"><div class="w"><h2>{e(T['credentials'])}</h2><div class="creds">{credhtml}</div></div></section>"""
+    (OUT / "ar/about.html").write_text(ar_page(f"{T['about_title']} · {T['name']}", body, "about", "about.html"), encoding="utf-8")
 
 
 if __name__ == "__main__":

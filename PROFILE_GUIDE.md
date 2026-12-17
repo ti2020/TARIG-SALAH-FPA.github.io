@@ -22,9 +22,16 @@ Anything marked `"hidden": true` stays out of every output until you fill it in 
 ## Adding a model
 Add an entry to `models.json` (name, PDF, video, slides, infographic). The portfolio count and names in the CV update on the next build.
 
-## Portfolio website (site/)
+## Portfolio website
 
-`python3 tools/build_site.py` builds the website into `site/` from `data/profile.json`,
-`data/models/*.json` (full case studies) and `models.json` (practice models).
-To add a model case study, copy `data/models/henderson-manufacture.json`, fill it in
-from the model, and rebuild. Review checks marked "flag" show as open items until fixed.
+`python3 tools/build_site.py` builds the public website at the repository root
+(`index.html`, `models.html`, `about.html`, `models/`, `ar/`) from:
+
+- `data/profile.json`: person, roles, credentials (shared with the CV build)
+- `data/models/*.json`: one file per full model case study
+- `models.json`: practice models listed without a case study yet
+- `data/i18n/ar.json`: Arabic text for the Arabic home and about pages
+
+To add a model: copy `data/models/henderson-manufacture.json`, fill it in from the
+model, put its PDF printout in `files/`, rebuild, commit. Review checks marked
+"flag" show as open items until fixed.
