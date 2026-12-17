@@ -16,13 +16,28 @@ Credentials: Advanced Financial Modeler (AFM) (Financial Modeling Institute), Ce
 
 ## Experience entries
 
-### Senior Auditor, Forvis Mazars (Oct 2025 – Present)
+### Treasury Officer, ALFAILAQ CO LTD (May 2026 – Present)
 
-• Prepare IFRS financial statements for standalone and consolidated entities, ensuring full compliance and reporting accuracy.
-• Manage audit engagements from planning to completion, in line with auditing standards and firm policy.
-• Built standardised working papers now used as the office's primary reference, improving documentation quality and speed.
-• Evaluate internal controls and recommend improvements that reduce risk and improve efficiency.
-• Mentor junior auditors and present findings and recommendations to management.
+• Promoted to Treasury Officer in Oct 2026 after five months as Accounts Payable Specialist.
+• Forecast cash flow and manage liquidity, aligning monthly payment schedules with AR collections to close operational cash gaps.
+• Track disbursements for capital projects (assets under construction) to keep budgets on plan.
+• Run monthly balance confirmations with major suppliers and reconcile ledger differences before any payment is released.
+• Calculate and post monthly accruals, prepayments (rent, software subscriptions) and recurring contract payments for an accurate close.
+
+### Founder & Lead Instructor, Modeller Hub (Apr 2026 – Present)
+
+• Founded and teach an 8-week AFM exam-prep course built on the Financial Modeling Institute (FMI) standard.
+• Build the model live in Excel; students rebuild each schedule and pass my weekly review before moving on.
+• Designed a 6-month practice plan across 17 FMI exam and practice cases, supported by a private community and an AI teaching assistant.
+• Run free AFM workshops and webinars for finance professionals.
+
+### Senior Auditor, Forvis Mazars (Oct 2025 – Apr 2026)
+
+• Prepared IFRS financial statements for standalone and consolidated entities, ensuring full compliance and reporting accuracy.
+• Managed audit engagements from planning to completion, in line with auditing standards and firm policy.
+• Built standardised working papers adopted as the office's primary reference, speeding up documentation.
+• Evaluated internal controls and recommended improvements that reduced risk and improved efficiency.
+• Mentored junior auditors and presented findings and recommendations to management.
 
 ### Financial Analyst, Star Food Manufacturer Company (Sep 2024 – Oct 2025)
 

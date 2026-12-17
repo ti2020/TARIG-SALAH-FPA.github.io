@@ -135,6 +135,7 @@ body { font-size: 9.6pt; line-height: 1.35; }
 h2 { margin: 9px 0 4px; }
 .job { margin-bottom: 5px; }
 li { margin-bottom: 1px; }
+.page { padding: 2mm 0; }
 """
 
 
