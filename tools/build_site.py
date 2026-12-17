@@ -248,6 +248,9 @@ def build():
         if c["downloads"].get("video"):
             dl.append(f'<a class="btn alt" href="{e(c["downloads"]["video"])}">Video walkthrough</a>')
         npass = sum(1 for k in c["checks"] if k["status"] == "pass")
+        log = ""
+        if c.get("review_log"):
+            log = '<section style="padding-top:0"><div class="w"><h2>Fixed in review</h2><ul class="f">' + "".join(f"<li>{e(x)}</li>" for x in c["review_log"]) + "</ul></div></section>"
         body = f"""<section style="padding-bottom:32px"><div class="w"><a class="crumb" href="../models.html">Models</a>
 <div class="chips" style="margin:14px 0"><span class="chip">{e(c['type'])}</span><span class="chip">{e(c['sector'])}</span><span class="chip">{e(c['standard'])}</span></div>
 <h1>{e(c['name'])}</h1><p class="q" style="margin-top:18px">{e(c['question'])}</p><p class="lede" style="margin-bottom:0">{e(c['summary'])}</p></div></section>
@@ -256,8 +259,8 @@ def build():
 <div class="fig"><h3>Revenue by scenario</h3><p class="note">{e(c['units'])}</p>{chart(c, 'Revenue', 300, 520)}</div></div></section>
 <section style="padding-top:0"><div class="w"><h2>Model map</h2><div class="map">{smap}</div></div></section>
 <section style="padding-top:0"><div class="w two"><div><h2>Key assumptions</h2><table><tbody>{arows}</tbody></table></div>
-<div><h2>Review checks</h2><p class="meta">{npass} of {len(c['checks'])} passed. Flags are open items with the fix noted.</p><div class="checks">{checks}</div></div></div></section>
-<section style="padding-top:0"><div class="w"><h2>Outputs</h2><div class="scroll"><table><thead><tr><th></th><th>Case</th>{"".join(f'<th class="n">{y}{"F" if y in c["forecast"] else "A"}</th>' for y in yrs)}</tr></thead><tbody>{trows}</tbody></table></div>
+<div><h2>Review checks</h2><p class="meta">{npass} of {len(c['checks'])} passed. Each check was run on the model file itself.</p><div class="checks">{checks}</div></div></div></section>
+{log}<section style="padding-top:0"><div class="w"><h2>Outputs</h2><div class="scroll"><table><thead><tr><th></th><th>Case</th>{"".join(f'<th class="n">{y}{"F" if y in c["forecast"] else "A"}</th>' for y in yrs)}</tr></thead><tbody>{trows}</tbody></table></div>
 <p class="meta" style="margin-top:8px">{e(c['units'])}. A = actual, F = forecast.</p></div></section>
 <section style="padding-top:0"><div class="w two"><div><h2>What I'd improve</h2><p>{e(c['improve'])}</p></div>
 <div><h2>Files</h2><div class="row">{"".join(dl)}</div><p class="meta" style="margin-top:12px">Built {e(c['built'])}.</p></div></div></section>"""

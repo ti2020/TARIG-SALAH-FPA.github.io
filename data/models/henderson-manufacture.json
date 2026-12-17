@@ -177,45 +177,45 @@
         14.1,
         23.7,
         2.2,
-        20.3,
-        5.1,
-        30.6,
-        24.1,
-        9.1
+        20.1,
+        4.9,
+        30.3,
+        23.8,
+        8.9
       ],
       "Best": [
         14.1,
         23.7,
         2.2,
-        27.9,
-        12.8,
-        41.1,
-        35.7,
+        27.8,
+        12.7,
+        40.9,
+        35.6,
         20.9
       ],
       "Worse": [
         14.1,
         23.7,
         2.2,
-        11.7,
-        -3.9,
-        18.0,
-        10.3,
-        -5.3
+        11.6,
+        -4.0,
+        17.8,
+        10.1,
+        -5.4
       ]
     }
   },
   "headline_chart": "EBITDA",
   "findings": [
     "Price is the lever that matters: a 4% price move swings 2026 EBITDA from $20.7m in the worse case to $56.7m in the best case.",
-    "In the worse case the company posts net losses in 2023 and 2026, so the dividend drops to zero in those years.",
-    "In the worse case the revolver draws every year, $86m in total by 2026, to cover capex and debt service."
+    "In the worse case the company posts net losses in 2023 and 2026 ($4.0m and $5.4m), so no dividend is paid in those years.",
+    "In the worse case the revolver draws every year, $87m in total by 2026, and cash never drops below zero."
   ],
   "checks": [
     {
       "status": "pass",
       "name": "Balance sheet balances",
-      "detail": "Assets equal liabilities plus equity in every year, 2019 to 2026 (check row is zero)."
+      "detail": "Assets equal liabilities plus equity in every year and every scenario (check row is zero, 2019 to 2026)."
     },
     {
       "status": "pass",
@@ -228,19 +228,29 @@
       "detail": "No hard-coded numbers in the forecast columns of the Model sheet (checked cell by cell); every input sits on Assumptions or Scenarios."
     },
     {
-      "status": "flag",
+      "status": "pass",
       "name": "Cash never negative",
-      "detail": "In the worse case, closing cash falls below zero in 2022, 2024 and 2025 (-$4.7m, -$7.2m, -$4.1m) even though the revolver draws. The revolver should be sized to keep cash at or above a minimum balance."
+      "detail": "Fixed in review: the revolver test added dividends to free cash flow instead of subtracting them. With the sign corrected, the revolver covers every shortfall and cash stays at or above zero in all three cases."
     },
     {
-      "status": "flag",
+      "status": "pass",
+      "name": "Summary matches the model",
+      "detail": "Summary values for all three cases were recalculated from the corrected model."
+    },
+    {
+      "status": "pass",
       "name": "Labels and spelling",
-      "detail": "Cover and assumption labels need a proofread (for example Scenarios, Research, Corporate, Advanced)."
+      "detail": "Cover, assumption and schedule labels proofread (Scenarios, Research, Corporate, Advanced and others)."
     }
   ],
-  "improve": "I would add a minimum-cash rule so the revolver draws whatever keeps cash at or above zero, add a sensitivity table of 2026 EBITDA against price and volume, and proofread every label before release.",
+  "improve": "Next I would add a minimum-cash balance and a sensitivity table of 2026 EBITDA against price and volume, so a reader can see the break-even price at a glance.",
   "downloads": {
     "pdf": "files/henderson-manufacture-model.pdf",
     "video": "https://www.youtube.com/watch?v=xGWlE_y2vpQ"
-  }
+  },
+  "review_log": [
+    "Revolver: dividends now reduce free cash flow (Model sheet, row 304), which removed negative cash in 2022, 2024 and 2025 of the worse case.",
+    "Summary sheet refreshed for base, best and worse cases.",
+    "Over twenty labels corrected; author name matched to the CV."
+  ]
 }

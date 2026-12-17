@@ -16,9 +16,10 @@
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
-  "question": "What happens to Passion Paints' margins and cash when plant capacity steps down from 25,000 to 20,000 units in 2025, with fixed costs that don't shrink with it?",
+  "question": "What happens to Passion Paints' margins when plant capacity steps down from 25,000 to 20,000 units in 2025 and 15,000 in 2026, while fixed costs stay put?",
   "summary": "An integrated forecast for a US paint maker with fixed and variable debt, preferred and common equity, buybacks and a heavy capex plan. The model shows how a capacity cut turns fixed costs into a margin problem.",
   "sheets": [
     {
@@ -56,8 +57,12 @@
       "$150 per unit, +2.5% a year"
     ],
     [
-      "Capacity",
-      "25,000 units, 20,000 from 2025"
+      "Plant capacity",
+      "25,000 units, then 20,000 (2025) and 15,000 (2026)"
+    ],
+    [
+      "Auxiliary sales",
+      "$275.5m in 2021, +4.5% a year"
     ],
     [
       "Cost split",
@@ -104,35 +109,39 @@
       2022,
       2023,
       2024,
-      2025
+      2025,
+      2026
     ],
     "Revenue": {
       "Base": [
         3194.1,
         3524.7,
         3652.2,
-        3843.8,
-        3939.8,
-        4038.3,
-        3311.4
+        4131.6,
+        4240.7,
+        4352.7,
+        3640.0,
+        2889.0
       ],
       "Best": [
         3194.1,
         3524.7,
         3652.2,
-        3848.4,
-        3949.5,
-        4053.1,
-        3327.6
+        4136.3,
+        4250.3,
+        4367.5,
+        3656.2,
+        2904.6
       ],
       "Worse": [
         3194.1,
         3524.7,
         3652.2,
-        3843.5,
-        3939.4,
-        4037.6,
-        3310.6
+        4127.0,
+        4231.1,
+        4338.0,
+        3623.9,
+        2873.5
       ]
     },
     "EBITDA": {
@@ -140,100 +149,114 @@
         660.3,
         706.1,
         888.9,
-        883.7,
-        905.8,
-        928.5,
-        534.6
+        1171.6,
+        1206.7,
+        1242.9,
+        863.1,
+        463.8
       ],
       "Best": [
         660.3,
         706.1,
         888.9,
-        884.8,
-        908.0,
-        931.9,
-        537.2
+        1179.9,
+        1223.7,
+        1269.0,
+        892.8,
+        494.1
       ],
       "Worse": [
         660.3,
         706.1,
         888.9,
-        883.7,
-        905.7,
-        928.3,
-        534.5
+        1163.3,
+        1189.7,
+        1216.7,
+        833.4,
+        433.5
       ]
     },
     "Net income": {
       "Base": [
         387.8,
-        420.0,
+        419.9,
         601.9,
-        493.1,
-        499.6,
-        506.0,
-        240.9
+        680.6,
+        696.4,
+        712.5,
+        457.7,
+        189.5
       ],
       "Best": [
         387.8,
-        420.0,
+        419.9,
         601.9,
-        493.8,
-        501.1,
-        508.2,
-        242.6
+        686.0,
+        707.5,
+        729.6,
+        477.2,
+        209.5
       ],
       "Worse": [
         387.8,
-        420.0,
+        419.9,
         601.9,
-        493.0,
-        499.6,
-        505.8,
-        240.8
+        675.2,
+        685.3,
+        695.4,
+        438.2,
+        169.5
       ]
     }
   },
   "headline_chart": "EBITDA",
   "findings": [
-    "The 2025 capacity cut drops revenue 18% but EBITDA 42%, because fixed cost per unit jumps from $33 to $43.",
-    "EBITDA margin falls from 46% in 2024 to 26% in 2025: operating leverage working in reverse.",
-    "Cash keeps building to about $550m by 2025 despite $220m to $260m of capex a year, so the revolver is never needed."
+    "The capacity cuts take base-case EBITDA from $1,243m in 2024 to $863m in 2025 and $464m in 2026, because fixed cost per unit rises from $33 to $59.",
+    "EBITDA margin falls from 29% in 2024 to 16% in 2026: operating leverage working in reverse.",
+    "Cash builds to about $1.3bn by 2026 with no revolver draw, so the company could fund the capacity problem itself."
   ],
   "checks": [
     {
-      "status": "flag",
+      "status": "pass",
       "name": "Balance sheet balances",
-      "detail": "Off by $0.016m in every forecast year. Small, but a reviewer will stop on it: trace and close before release."
-    },
-    {
-      "status": "flag",
-      "name": "Inputs kept apart",
-      "detail": "Capacity (25,000, 20,000 and 15,000 units) is typed into Model sheet formulas, and one balance-sheet row holds a hard-coded 116. Both belong on the Assumptions sheet."
+      "detail": "Zero difference in every forecast year and every case. Fixed in review: opening 2022 cash now comes from the 2021 balance sheet ($86.2m), not the rebuilt cash flow ($86.184m)."
     },
     {
       "status": "pass",
-      "name": "One scenario switch",
-      "detail": "A single input drives price and cost inflation for all three cases."
+      "name": "Units are consistent",
+      "detail": "Fixed in review: auxiliary sales were divided by 1,000,000 a second time and showed as zero. They now add about $288m to 2022 revenue."
     },
     {
-      "status": "flag",
-      "name": "Scenarios move the answer",
-      "detail": "Best and worse cases differ from base by under 0.5%, so the scenarios barely test the business. Widen the ranges or add volume and capacity levers."
+      "status": "pass",
+      "name": "Inputs kept apart",
+      "detail": "Fixed in review: plant capacity moved from Model formulas to the Assumptions sheet, and goodwill now rolls forward by formula instead of a typed 116."
+    },
+    {
+      "status": "pass",
+      "name": "Scenarios built correctly",
+      "detail": "Fixed in review: the worse case was built from the best case, and lower cost inflation now counts as the best case. Best and worse move 2026 EBITDA by about 6.5% either side of base."
+    },
+    {
+      "status": "pass",
+      "name": "Summary margins",
+      "detail": "Fixed in review: summary margins divided EBITDA by the year number. They now divide by revenue, and all three cases were refreshed."
     },
     {
       "status": "flag",
       "name": "Summary covers every forecast year",
-      "detail": "The Summary sheet stops at 2025, but the model runs to 2026 (when capacity falls again to 15,000 units)."
-    },
-    {
-      "status": "flag",
-      "name": "Units are consistent",
-      "detail": "Auxiliary sales of $275.5m are divided by 1,000,000 a second time from 2022, so they show as zero instead of about $288m. One formula fix adds roughly $290m a year to revenue."
+      "detail": "The Summary sheet stops at 2025, one year short of the model. The 2026 column needs room next to the trend sparklines."
     }
   ],
-  "improve": "I would fix the auxiliary-sales unit error, move capacity onto the Assumptions sheet, close the balance check, widen the scenarios so they test capacity and price rather than a 0.1% change, and extend the Summary to 2026.",
+  "improve": "Next I would extend the Summary to 2026, widen the scenarios to test capacity directly, and add a break-even volume for the smaller plant.",
   "downloads": {
-    "video": "https://www.youtube.com/watch?v=xrmiFZqyOmU"
-  }
+    "video": "https://www.youtube.com/watch?v=xrmiFZqyOmU",
+    "pdf": "files/passion-paints-model.pdf"
+  },
+  "review_log": [
+    "Auxiliary sales unit error removed (+$288m revenue in 2022).",
+    "Opening-cash link fixed: balance check now zero.",
+    "Capacity and goodwill hard-codes moved to inputs.",
+    "Worse-case scenario rebuilt from the base case; cost-inflation direction corrected.",
+    "Summary margins fixed and values refreshed for all cases."
+  ]
 }
