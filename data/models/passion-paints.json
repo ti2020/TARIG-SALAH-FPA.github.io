@@ -1,0 +1,239 @@
+{
+  "slug": "passion-paints",
+  "name": "Passion Paints",
+  "listing_name": "PASSION PAINTS",
+  "type": "Three-statement forecast",
+  "sector": "Manufacturing, paints",
+  "standard": "FMI Advanced Financial Modeler (AFM) case",
+  "built": "May 2025",
+  "units": "$ millions",
+  "history": [
+    2019,
+    2020,
+    2021
+  ],
+  "forecast": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "question": "What happens to Passion Paints' margins and cash when plant capacity steps down from 25,000 to 20,000 units in 2025, with fixed costs that don't shrink with it?",
+  "summary": "An integrated forecast for a US paint maker with fixed and variable debt, preferred and common equity, buybacks and a heavy capex plan. The model shows how a capacity cut turns fixed costs into a margin problem.",
+  "sheets": [
+    {
+      "name": "Cover",
+      "role": "Purpose, author, date"
+    },
+    {
+      "name": "Assumptions",
+      "role": "Price, volume, cost split, tax, working capital, debt and equity"
+    },
+    {
+      "name": "Scenarios",
+      "role": "One switch: base, best (+5%), worse (-5%)"
+    },
+    {
+      "name": "Model",
+      "role": "Revenue and unit-cost build, three statements, debt, revolver and equity"
+    },
+    {
+      "name": "Actuals",
+      "role": "2019 to 2021 reported statements"
+    },
+    {
+      "name": "Summary",
+      "role": "Revenue, EBITDA and net income for all three cases"
+    }
+  ],
+  "assumptions": [
+    [
+      "Forecast start",
+      "2022"
+    ],
+    [
+      "Sale price",
+      "$150 per unit, +2.5% a year"
+    ],
+    [
+      "Capacity",
+      "25,000 units, 20,000 from 2025"
+    ],
+    [
+      "Cost split",
+      "70% variable, 30% fixed"
+    ],
+    [
+      "Cost inflation",
+      "2.5% a year"
+    ],
+    [
+      "Tax rate",
+      "35%"
+    ],
+    [
+      "Fixed and variable debt",
+      "Repay $25m and $35m a year"
+    ],
+    [
+      "Interest",
+      "4.2% fixed, 3.4% variable, 4.2% revolver"
+    ],
+    [
+      "Common dividend",
+      "25% of net income"
+    ],
+    [
+      "Additional capex",
+      "$220m rising to $260m a year"
+    ],
+    [
+      "Receivable days",
+      "31"
+    ],
+    [
+      "Inventory days",
+      "93"
+    ]
+  ],
+  "series": {
+    "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "Revenue": {
+      "Base": [
+        3194.1,
+        3524.7,
+        3652.2,
+        3843.8,
+        3939.8,
+        4038.3,
+        3311.4
+      ],
+      "Best": [
+        3194.1,
+        3524.7,
+        3652.2,
+        3848.4,
+        3949.5,
+        4053.1,
+        3327.6
+      ],
+      "Worse": [
+        3194.1,
+        3524.7,
+        3652.2,
+        3843.5,
+        3939.4,
+        4037.6,
+        3310.6
+      ]
+    },
+    "EBITDA": {
+      "Base": [
+        660.3,
+        706.1,
+        888.9,
+        883.7,
+        905.8,
+        928.5,
+        534.6
+      ],
+      "Best": [
+        660.3,
+        706.1,
+        888.9,
+        884.8,
+        908.0,
+        931.9,
+        537.2
+      ],
+      "Worse": [
+        660.3,
+        706.1,
+        888.9,
+        883.7,
+        905.7,
+        928.3,
+        534.5
+      ]
+    },
+    "Net income": {
+      "Base": [
+        387.8,
+        420.0,
+        601.9,
+        493.1,
+        499.6,
+        506.0,
+        240.9
+      ],
+      "Best": [
+        387.8,
+        420.0,
+        601.9,
+        493.8,
+        501.1,
+        508.2,
+        242.6
+      ],
+      "Worse": [
+        387.8,
+        420.0,
+        601.9,
+        493.0,
+        499.6,
+        505.8,
+        240.8
+      ]
+    }
+  },
+  "headline_chart": "EBITDA",
+  "findings": [
+    "The 2025 capacity cut drops revenue 18% but EBITDA 42%, because fixed cost per unit jumps from $33 to $43.",
+    "EBITDA margin falls from 46% in 2024 to 26% in 2025: operating leverage working in reverse.",
+    "Cash keeps building to about $550m by 2025 despite $220m to $260m of capex a year, so the revolver is never needed."
+  ],
+  "checks": [
+    {
+      "status": "flag",
+      "name": "Balance sheet balances",
+      "detail": "Off by $0.016m in every forecast year. Small, but a reviewer will stop on it: trace and close before release."
+    },
+    {
+      "status": "flag",
+      "name": "Inputs kept apart",
+      "detail": "Capacity (25,000, 20,000 and 15,000 units) is typed into Model sheet formulas, and one balance-sheet row holds a hard-coded 116. Both belong on the Assumptions sheet."
+    },
+    {
+      "status": "pass",
+      "name": "One scenario switch",
+      "detail": "A single input drives price and cost inflation for all three cases."
+    },
+    {
+      "status": "flag",
+      "name": "Scenarios move the answer",
+      "detail": "Best and worse cases differ from base by under 0.5%, so the scenarios barely test the business. Widen the ranges or add volume and capacity levers."
+    },
+    {
+      "status": "flag",
+      "name": "Summary covers every forecast year",
+      "detail": "The Summary sheet stops at 2025, but the model runs to 2026 (when capacity falls again to 15,000 units)."
+    },
+    {
+      "status": "flag",
+      "name": "Units are consistent",
+      "detail": "Auxiliary sales of $275.5m are divided by 1,000,000 a second time from 2022, so they show as zero instead of about $288m. One formula fix adds roughly $290m a year to revenue."
+    }
+  ],
+  "improve": "I would fix the auxiliary-sales unit error, move capacity onto the Assumptions sheet, close the balance check, widen the scenarios so they test capacity and price rather than a 0.1% change, and extend the Summary to 2026.",
+  "downloads": {
+    "video": "https://www.youtube.com/watch?v=xrmiFZqyOmU"
+  }
+}
