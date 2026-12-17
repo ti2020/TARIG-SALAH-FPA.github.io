@@ -18,7 +18,7 @@ Credentials: Advanced Financial Modeler (AFM) (Financial Modeling Institute), Ce
 
 ### Treasury Officer, ALFAILAQ CO LTD (May 2026 – Present)
 
-• Promoted to Treasury Officer in Oct 2026 after five months as Accounts Payable Specialist.
+• Joined as Accounts Payable Specialist in May 2026; promoted to Treasury Officer in Oct 2026.
 • Forecast cash flow and manage liquidity, aligning monthly payment schedules with AR collections to close operational cash gaps.
 • Track disbursements for capital projects (assets under construction) to keep budgets on plan.
 • Run monthly balance confirmations with major suppliers and reconcile ledger differences before any payment is released.
