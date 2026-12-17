@@ -1,0 +1,227 @@
+{
+ "slug": "farley",
+ "name": "Farley Inc.",
+ "listing_name": "FARLY",
+ "type": "Three-statement forecast",
+ "sector": "Manufacturing",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "October 2025",
+ "units": "$ millions",
+ "history": [
+  2021,
+  2022,
+  2023
+ ],
+ "forecast": [
+  2024,
+  2025,
+  2026,
+  2027,
+  2028
+ ],
+ "question": "How sensitive is a high-fixed-cost manufacturer to price, and what does a 25% price fall do to its funding?",
+ "summary": "A five-year forecast with price and capacity-capped volume, freight per unit, fixed and variable costs, and interest on variable debt that steps up with debt-to-EBITDA.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Assumptions",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2024 to 2028, 5 years"
+  ],
+  [
+   "Units",
+   "$ millions"
+  ],
+  [
+   "Scenario drivers",
+   "Price, volume and cost inflation"
+  ],
+  [
+   "Best and worse case",
+   "±25% on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026,
+   2027,
+   2028
+  ],
+  "Revenue": {
+   "Base": [
+    5118.4,
+    5392.4,
+    5277.2,
+    5488.5,
+    5700.5,
+    5919.2,
+    6145.0,
+    6303.2
+   ],
+   "Best": [
+    5118.4,
+    5392.4,
+    5277.2,
+    6990.8,
+    7306.5,
+    7634.8,
+    7885.5,
+    7986.7
+   ],
+   "Worse": [
+    5118.4,
+    5392.4,
+    5277.2,
+    4004.1,
+    4131.9,
+    4262.7,
+    4396.6,
+    4533.7
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    817.3,
+    909.4,
+    779.3,
+    815.2,
+    832.8,
+    848.3,
+    861.5,
+    828.1
+   ],
+   "Best": [
+    817.3,
+    909.4,
+    779.3,
+    2330.0,
+    2473.7,
+    2622.4,
+    2713.7,
+    2698.5
+   ],
+   "Worse": [
+    817.3,
+    909.4,
+    779.3,
+    -681.6,
+    -770.5,
+    -866.8,
+    -971.0,
+    -1083.6
+   ]
+  },
+  "Net income": {
+   "Base": [
+    345.7,
+    349.5,
+    267.2,
+    190.7,
+    199.2,
+    205.3,
+    211.2,
+    188.0
+   ],
+   "Best": [
+    345.7,
+    349.5,
+    267.2,
+    1193.0,
+    1304.5,
+    1427.7,
+    1521.0,
+    1544.6
+   ],
+   "Worse": [
+    345.7,
+    349.5,
+    267.2,
+    -780.1,
+    -883.2,
+    -1009.0,
+    -1142.5,
+    -1287.3
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "In the base case EBITDA grows slowly, from $815m in 2024 to $828m in 2028, and the revolver funds $540m by 2028 because dividends exceed free cash flow.",
+  "A 25% price fall in the worse case turns EBITDA negative (about -$680m in 2024) and the revolver reaches $4.2bn by 2028.",
+  "A 25% price rise in the best case lifts 2028 EBITDA to $2.7bn."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2021 to 2028), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves price, volume and cost inflation together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver covers every shortfall, so cash never drops below zero in any case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  },
+  {
+   "status": "flag",
+   "name": "Interest-rate lookup",
+   "detail": "When debt-to-EBITDA is negative or above 5x the lookup falls back to the lowest 1% spread. It does not change the base or best case, but it understates interest in the worse case."
+  }
+ ],
+ "review_log": [
+  "Financing cash flow left out the revolver line, so any revolver draw lowered cash instead of raising it and the balance sheet stopped balancing once the corrected base case needed the revolver.",
+  "Net revenue added freight instead of subtracting it, overstating revenue by about $700m a year and doubling EBITDA.",
+  "Worse-case price and volume were built from the best case; they now flex the base case.",
+  "3 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would cap the interest-rate lookup at the top band, because a negative debt-to-EBITDA currently returns the lowest rate.",
+ "downloads": {
+  "pdf": "files/farley-model.pdf",
+  "video": "https://www.youtube.com/watch?v=vYhPDhpBn0I"
+ }
+}

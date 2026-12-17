@@ -1,0 +1,222 @@
+{
+ "slug": "nudu-noodles",
+ "name": "Nudu Noodles",
+ "listing_name": "NUDU NOODLES",
+ "type": "Three-statement forecast",
+ "sector": "Food manufacturing",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "July 2025",
+ "units": "$ millions",
+ "history": [
+  2022,
+  2023,
+  2024
+ ],
+ "forecast": [
+  2025,
+  2026,
+  2027,
+  2028,
+  2029
+ ],
+ "question": "Can a noodle maker fund a new product launch from its own cash, or does the plan push it onto the revolver?",
+ "summary": "A five-year forecast for two noodle product lines, with volume capped by plant capacity, raw materials costed per unit (wheat, potato starch and others) and fixed costs that grow with inflation.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Assumptions",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2025 to 2029, 5 years"
+  ],
+  [
+   "Units",
+   "$ millions"
+  ],
+  [
+   "Scenario drivers",
+   "Price, volume and raw-material cost inflation"
+  ],
+  [
+   "Best and worse case",
+   "±10% on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2022,
+   2023,
+   2024,
+   2025,
+   2026,
+   2027,
+   2028,
+   2029
+  ],
+  "Revenue": {
+   "Base": [
+    520.0,
+    515.5,
+    532.0,
+    559.5,
+    652.4,
+    678.2,
+    682.2,
+    716.8
+   ],
+   "Best": [
+    520.0,
+    515.5,
+    532.0,
+    561.9,
+    657.2,
+    685.6,
+    691.4,
+    730.4
+   ],
+   "Worse": [
+    520.0,
+    515.5,
+    532.0,
+    557.1,
+    647.7,
+    670.8,
+    673.1,
+    704.8
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    245.0,
+    217.9,
+    250.5,
+    228.5,
+    274.3,
+    284.1,
+    277.9,
+    291.0
+   ],
+   "Best": [
+    245.0,
+    217.9,
+    250.5,
+    230.9,
+    281.1,
+    294.7,
+    291.5,
+    310.4
+   ],
+   "Worse": [
+    245.0,
+    217.9,
+    250.5,
+    226.1,
+    267.6,
+    273.5,
+    264.3,
+    272.7
+   ]
+  },
+  "Net income": {
+   "Base": [
+    62.5,
+    39.3,
+    83.9,
+    144.9,
+    161.3,
+    148.6,
+    126.8,
+    112.6
+   ],
+   "Best": [
+    62.5,
+    39.3,
+    83.9,
+    146.4,
+    165.7,
+    155.6,
+    135.9,
+    125.6
+   ],
+   "Worse": [
+    62.5,
+    39.3,
+    83.9,
+    143.3,
+    156.9,
+    141.6,
+    117.8,
+    100.2
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "The launch and capex plan use up $247m of cash by 2026, so the revolver draws every year from 2026 to 2028, peaking at $512m.",
+  "EBITDA grows from $229m in 2025 to $291m in 2029, but net income falls from $145m to $113m as interest on the revolver builds.",
+  "Best and worse cases move 2029 EBITDA by 6% to 7% either way."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2022 to 2029), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves price, volume and raw-material cost inflation together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver covers every shortfall, so cash never drops below zero in any case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  }
+ ],
+ "review_log": [
+  "2026 fixed costs and SG&A grew from 2024 instead of 2025, skipping a year of inflation.",
+  "2025 fixed cost per unit divided by 2026 volume; it now uses 2025 volume.",
+  "Fixed-cost efficiency for 2026 compared with 2024; 2025 total cost per unit was blank.",
+  "4 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would test a slower launch or lower dividend, because the revolver is doing most of the funding work.",
+ "downloads": {
+  "pdf": "files/nudu-noodles-model.pdf",
+  "video": "https://www.youtube.com/watch?v=WOleqsaOY_Y"
+ }
+}

@@ -226,9 +226,12 @@ def build():
     (OUT / "index.html").write_text(page("Tarig Salah, financial modeller", body, ar_href="ar/index.html", desc="Financial model case studies by Tarig Salah, AFM and CMA, Riyadh."), encoding="utf-8")
 
     plist = "".join(f"""<div class="pm"><span>{e(m['name'].title())}</span><a href="{e(m['video'].split('?')[0].replace('/embed/', '/watch?v='))}">Walkthrough</a></div>""" for m in practice)
-    body = f"""<section><div class="w"><h1>Models</h1><p class="lede">{len(cases)} full case studies and {len(practice)} practice models from FMI exam preparation. Case studies are added as each model passes review.</p>
+    lede = (f"{len(cases)} full case studies and {len(practice)} practice models from FMI exam preparation. Case studies are added as each model passes review."
+            if practice else f"{len(cases)} financial models, each reviewed, corrected and recalculated, with the printout and the checks that were run.")
+    psec = (f"""<section style="padding-top:0"><div class="w"><h2>Practice models</h2><p class="meta">Each has a recorded walkthrough. Case studies to follow.</p><div class="plist">{plist}</div></div></section>""" if practice else "")
+    body = f"""<section><div class="w"><h1>Models</h1><p class="lede">{lede}</p>
 <div class="cards">{"".join(case_card(c) for c in cases)}</div></div></section>
-<section style="padding-top:0"><div class="w"><h2>Practice models</h2><p class="meta">Each has a recorded walkthrough. Case studies to follow.</p><div class="plist">{plist}</div></div></section>"""
+{psec}"""
     (OUT / "models.html").write_text(page("Models · Tarig Salah", body, current="Models"), encoding="utf-8")
 
     for c in cases:

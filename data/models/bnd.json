@@ -1,0 +1,220 @@
+{
+ "slug": "bnd",
+ "name": "BND Company",
+ "listing_name": "BND",
+ "type": "Three-statement forecast",
+ "sector": "Manufacturing",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "October 2025",
+ "units": "$ millions",
+ "history": [
+  2019,
+  2020,
+  2021
+ ],
+ "forecast": [
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "question": "How does a manufacturer with thin 2021 margins recover, and when does it need the revolver?",
+ "summary": "A five-year forecast with price, volume and cost per unit for the main product plus auxiliary sales, a fixed and variable cost base, and full debt, equity and revolver schedules.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Assumptions",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2022 to 2026, 5 years"
+  ],
+  [
+   "Units",
+   "$ millions"
+  ],
+  [
+   "Scenario drivers",
+   "Sale price growth, volume growth and inflation"
+  ],
+  [
+   "Best and worse case",
+   "±30% on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "Revenue": {
+   "Base": [
+    3194.1,
+    3524.7,
+    3829.2,
+    4025.0,
+    4231.3,
+    4448.6,
+    4677.6,
+    4918.9
+   ],
+   "Best": [
+    3194.1,
+    3524.7,
+    3829.2,
+    4080.4,
+    4349.2,
+    4636.8,
+    4944.7,
+    5274.2
+   ],
+   "Worse": [
+    3194.1,
+    3524.7,
+    3829.2,
+    3970.1,
+    4116.2,
+    4267.8,
+    4425.1,
+    4588.3
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    390.4,
+    418.3,
+    391.5,
+    544.1,
+    658.4,
+    780.7,
+    911.6,
+    1051.5
+   ],
+   "Best": [
+    390.4,
+    418.3,
+    391.5,
+    576.2,
+    724.1,
+    885.8,
+    1062.4,
+    1254.9
+   ],
+   "Worse": [
+    390.4,
+    418.3,
+    391.5,
+    512.4,
+    594.7,
+    681.1,
+    771.8,
+    866.7
+   ]
+  },
+  "Net income": {
+   "Base": [
+    59.9,
+    70.2,
+    51.6,
+    268.4,
+    333.6,
+    402.4,
+    479.1,
+    561.4
+   ],
+   "Best": [
+    59.9,
+    70.2,
+    51.6,
+    289.3,
+    376.5,
+    471.8,
+    577.7,
+    694.7
+   ],
+   "Worse": [
+    59.9,
+    70.2,
+    51.6,
+    247.8,
+    292.2,
+    336.3,
+    386.2,
+    440.2
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "EBITDA margin recovers from 10% in 2021 to 21% in 2026 in the base case as price grows faster than costs.",
+  "Cash falls to zero in 2023, so the revolver draws $29m and repays it the next year.",
+  "In the worse case the revolver draws $70m in 2023 and is cleared by 2025."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2019 to 2026), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves sale price growth, volume growth and inflation together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver covers every shortfall, so cash never drops below zero in any case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  }
+ ],
+ "review_log": [
+  "All three worse-case drivers were built from the best case (worse growth was +30% then -30%, i.e. -9% instead of -30%); they now flex the base case.",
+  "2 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would add a sensitivity table of 2026 EBITDA against price and volume growth.",
+ "downloads": {
+  "pdf": "files/bnd-model.pdf",
+  "video": "https://www.youtube.com/watch?v=Iw9EHkmO7FU"
+ }
+}
