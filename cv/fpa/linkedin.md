@@ -24,14 +24,14 @@ Credentials: Advanced Financial Modeler (AFM) (Financial Modeling Institute), Ce
 • Run monthly balance confirmations with major suppliers and reconcile ledger differences before any payment is released.
 • Calculate and post monthly accruals, prepayments (rent, software subscriptions) and recurring contract payments for an accurate close.
 
-### Founder & Lead Instructor, Modeller Hub (Apr 2026 – Present)
+### Founder, Lead AFM Instructor & Subject Matter Expert, Modeller Hub (Jan 2026 – Present)
 
 • Founded and teach an 8-week AFM exam-prep course built on the Financial Modeling Institute (FMI) standard.
 • Build the model live in Excel; students rebuild each schedule and pass my weekly review before moving on.
 • Designed a 6-month practice plan across 17 FMI exam and practice cases, supported by a private community and an AI teaching assistant.
 • Run free AFM workshops and webinars for finance professionals.
 
-### Senior Auditor, Forvis Mazars (Oct 2025 – Apr 2026)
+### Senior Auditor, Forvis Mazars (Oct 2025 – Mar 2026)
 
 • Prepared IFRS financial statements for standalone and consolidated entities, ensuring full compliance and reporting accuracy.
 • Managed audit engagements from planning to completion, in line with auditing standards and firm policy.
@@ -39,7 +39,7 @@ Credentials: Advanced Financial Modeler (AFM) (Financial Modeling Institute), Ce
 • Evaluated internal controls and recommended improvements that reduced risk and improved efficiency.
 • Mentored junior auditors and presented findings and recommendations to management.
 
-### Financial Analyst, Star Food Manufacturer Company (Sep 2024 – Oct 2025)
+### Financial Cost Analyst, Star Food Manufacturer Company (Oct 2024 – Nov 2025)
 
 • Improved product-line margins by 7% by building dynamic cost reports and identifying key performance variances.
 • Led financial analysis and cost-structure reviews for 72 products across Cairo and six other governorates, supporting strategic budgeting.

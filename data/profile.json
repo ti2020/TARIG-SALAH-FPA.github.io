@@ -29,7 +29,7 @@
     },
     "financial-analyst": {
       "title": "Financial Analyst",
-      "summary": "Financial Analyst, CMA and Advanced Financial Modeler (AFM), one of four recognised by FMI in Sudan. Drove a 7% margin improvement through cost control and performance analysis, and builds IFRS financial statements for standalone and consolidated entities. I turn complex financial data into insight management can act on.",
+      "summary": "Financial Analyst, CMA and Advanced Financial Modeler (AFM), one of four recognised by FMI in Sudan. Drove a 7% margin improvement through cost control and performance analysis, has built IFRS financial statements for standalone and consolidated entities, and now runs treasury and cash-flow forecasting in Riyadh. I turn complex financial data into insight management can act on.",
       "skills_first": ["finance", "modeling", "tools"]
     },
     "cost-analyst": {
@@ -49,7 +49,7 @@
     },
     "finance-controller": {
       "title": "Finance Controller",
-      "summary": "Finance professional with IFRS reporting, audit and cost-control experience. Treasury Officer in Riyadh managing cash flow, liquidity and payables; previously a Senior Auditor at Forvis Mazars preparing standalone and consolidated statements, and a Financial Analyst who lifted product margins by 7%. CMA and Advanced Financial Modeler (AFM) focused on strong controls and reliable reporting.",
+      "summary": "Finance professional with IFRS reporting, audit and cost-control experience. Treasury Officer in Riyadh managing cash flow, liquidity and payables; previously a Senior Auditor at Forvis Mazars preparing standalone and consolidated statements, and a Financial Cost Analyst who lifted product margins by 7%. CMA and Advanced Financial Modeler (AFM) focused on strong controls and reliable reporting.",
       "skills_first": ["finance", "modeling", "tools"]
     }
   },
@@ -74,9 +74,9 @@
     {
       "company": "Modeller Hub",
       "logo": "assets/logos/modeller-hub.png",
-      "role": "Founder & Lead Instructor",
+      "role": "Founder, Lead AFM Instructor & Subject Matter Expert",
       "location": "Remote",
-      "start": "Apr 2026",
+      "start": "Jan 2026",
       "end": "Present",
       "bullets": [
         "Founded and teach an 8-week AFM exam-prep course built on the Financial Modeling Institute (FMI) standard.",
@@ -92,7 +92,7 @@
       "role": "Senior Auditor",
       "location": "Kuwait (remote)",
       "start": "Oct 2025",
-      "end": "Apr 2026",
+      "end": "Mar 2026",
       "bullets": [
         "Prepared IFRS financial statements for standalone and consolidated entities, ensuring full compliance and reporting accuracy.",
         "Managed audit engagements from planning to completion, in line with auditing standards and firm policy.",
@@ -105,10 +105,10 @@
     {
       "company": "Star Food Manufacturer Company",
       "logo": "assets/logos/star-food.png",
-      "role": "Financial Analyst",
-      "location": "Egypt",
-      "start": "Sep 2024",
-      "end": "Oct 2025",
+      "role": "Financial Cost Analyst",
+      "location": "Cairo, Egypt",
+      "start": "Oct 2024",
+      "end": "Nov 2025",
       "bullets": [
         "Improved product-line margins by 7% by building dynamic cost reports and identifying key performance variances.",
         "Led financial analysis and cost-structure reviews for 72 products across Cairo and six other governorates, supporting strategic budgeting.",
