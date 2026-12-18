@@ -172,6 +172,8 @@ body{background:#03081A url(space/stars.svg) repeat;background-size:700px 700px}
 .scene{padding:clamp(80px,10vw,130px) 0}
 .scene.contact{text-align:center}.scene.contact h2{font-size:clamp(36px,5vw,60px);text-shadow:0 2px 24px rgba(0,0,0,.7)}
 .credits{font-size:12px;color:var(--soft);line-height:1.6;margin-top:24px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tab{font:500 13px Inter,sans-serif;color:var(--soft);background:transparent;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 14px;cursor:pointer}.tab.on,.tab:hover{color:#03081A;background:var(--gold);border-color:var(--gold)}
+.cvframe{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5)}.cvframe iframe{display:block;width:100%;height:1500px;border:0}@media(max-width:700px){.cvframe iframe{height:1100px}}
 @media (prefers-reduced-motion: reduce){.drift,.crossing,.float,.glide{animation:none}.crossing{display:none}}
 @media(max-width:900px){.case-hero{grid-template-columns:minmax(0,1fr)}.case-hero .planet{width:min(300px,80%)}}
 @media(max-width:900px){.hero,.two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.map{grid-template-columns:repeat(3,minmax(0,1fr))}.map div{border-bottom:1px solid var(--line)}.band .w{grid-template-columns:repeat(2,minmax(0,1fr))}.band .w>div{border-right:0}}
@@ -180,9 +182,19 @@ body{background:#03081A url(space/stars.svg) repeat;background-size:700px 700px}
 """
 
 
+def contact_lines(p):
+    tg = f'<br><a href="https://t.me/{e(p["telegram"])}">Telegram @{e(p["telegram"])}</a>' if p.get("telegram") else ""
+    return (f'<p><a href="mailto:{e(p["email"])}">{e(p["email"])}</a><br>'
+            f'<a href="tel:{e(p["phone"].replace(" ", ""))}">{e(p["phone"])}</a> · <a href="{e(p["whatsapp"])}">WhatsApp</a>{tg}</p>')
+
+
+def tg_btn(p):
+    return f'<a class="btn alt" href="https://t.me/{e(p["telegram"])}">Telegram</a>' if p.get("telegram") else ""
+
+
 def page(title, body, depth=0, current="", desc="", ar_href=None):
     up = "../" * depth
-    nav = [("Models", "models.html"), ("About", "about.html"), ("CV", "cv/financial-modeler/cv.pdf")]
+    nav = [("Models", "models.html"), ("About", "about.html"), ("CV", "cv.html")]
     links = "".join(
         f'<a href="{up}{h}"{" aria-current=page" if l == current else ""}>{l}</a>' for l, h in nav)
     return f"""<!DOCTYPE html>
@@ -253,7 +265,7 @@ def build():
     PERSON.update(p)
     FOOT = f"""<footer><div class="w"><div><div class="brand" style="font-size:28px">Tarig Salah <b>Elmubark</b></div>
 <small>Financial modeller · {e(p['location'])}</small></div>
-<div><p>{e(p['email'])}</p><p><a href="{e(p['linkedin'])}">{e(p['linkedin_label'])}</a></p></div>
+<div>{contact_lines(p)}<p><a href="{e(p['linkedin'])}">{e(p['linkedin_label'])}</a></p></div>
 <p class="credits" style="flex-basis:100%">Space imagery courtesy of NASA and its mission partners, used under NASA's media guidelines; no endorsement is implied. <a href="{{up}}credits.html">Image credits</a></p></div></footer>"""
     shutil.rmtree(OUT / "models", ignore_errors=True)
     (OUT / "models").mkdir(parents=True, exist_ok=True)
@@ -300,7 +312,7 @@ def build():
 <div><b>The checks</b><p>Balance, cash, hard-codes and units, each marked pass or flag.</p></div></div></div></section>
 {scene_section("career", f'<div class="eyebrow"><i>III</i><span>Mission log</span></div><h2>Experience</h2><div class="jobs">{jobs}</div>')}
 <section><div class="w"><div class="eyebrow"><i>IV</i><span>Credentials</span></div><div class="creds">{credhtml}</div></div></section>
-{scene_section("contact", f'<h2>Let’s build the case.</h2><p class="lede" style="margin-inline:auto">{e(p["email"])} · Riyadh</p><div class="row" style="justify-content:center"><a class="btn" href="mailto:{e(p["email"])}">Email me</a><a class="btn alt" href="{e(p["linkedin"])}">LinkedIn</a></div>', cls="contact")}"""
+{scene_section("contact", f'<h2>Let’s build the case.</h2><p class="lede" style="margin-inline:auto">{e(p["email"])} · {e(p["phone"])} · Riyadh</p><div class="row" style="justify-content:center"><a class="btn" href="mailto:{e(p["email"])}">Email me</a><a class="btn alt" href="{e(p["whatsapp"])}">WhatsApp</a>{tg_btn(p)}<a class="btn alt" href="{e(p["linkedin"])}">LinkedIn</a></div>', cls="contact")}"""
     (OUT / "index.html").write_text(page("Tarig Salah, financial modeller", body, ar_href="ar/index.html", desc="Financial model case studies by Tarig Salah, AFM and CMA, Riyadh."), encoding="utf-8")
 
     plist = "".join(f"""<div class="pm"><span>{e(m['name'].title())}</span><a href="{e(m['video'].split('?')[0].replace('/embed/', '/watch?v='))}">Walkthrough</a></div>""" for m in practice)
@@ -367,6 +379,16 @@ def build():
     body = f"""<section><div class="w"><h1>Image credits</h1><p class="lede">The space imagery on this site comes from NASA and its mission partners. NASA imagery is generally not copyrighted; it is used here under NASA's media guidelines, and its use does not imply endorsement. Images are refreshed monthly. Last refresh: {e(SPACE.get('refreshed', ''))}.</p>
 <div class="scroll"><table><thead><tr><th>Image</th><th>Mission</th><th>Credit</th><th>Used for</th></tr></thead><tbody>{rows}</tbody></table></div></div></section>"""
     (OUT / "credits.html").write_text(page("Image credits · Tarig Salah", body, desc="Credits for the NASA space imagery used on this site."), encoding="utf-8")
+
+    tabs = "".join(f'<button type="button" class="tab{" on" if k == profile["default_target"] else ""}" data-role="{e(k)}">{e(v["title"])}</button>' for k, v in profile["targets"].items())
+    d0 = profile["default_target"]
+    body = f"""<section><div class="w"><div class="eyebrow"><i>CV</i><span>Always the current version</span></div><h1>Curriculum vitae</h1>
+<p class="lede">The CV below is rebuilt from the same source as this site, so it is always up to date. Pick the role it is tailored for, then read it here or download the PDF.</p>
+<div class="tabs" role="tablist">{tabs}</div>
+<div class="row" style="margin:18px 0"><a class="btn" id="cvpdf" href="cv/{d0}/cv.pdf">Download PDF</a><a class="btn alt" id="cvres" href="cv/{d0}/resume.pdf">One-page resume</a></div>
+<div class="cvframe"><iframe id="cvdoc" title="Curriculum vitae" src="cv/{d0}/cv.html" loading="lazy"></iframe></div></div></section>
+<script>document.querySelectorAll('.tab').forEach(function(b){{b.addEventListener('click',function(){{var r=b.dataset.role;document.querySelectorAll('.tab').forEach(function(x){{x.classList.toggle('on',x===b)}});document.getElementById('cvdoc').src='cv/'+r+'/cv.html';document.getElementById('cvpdf').href='cv/'+r+'/cv.pdf';document.getElementById('cvres').href='cv/'+r+'/resume.pdf';}})}})</script>"""
+    (OUT / "cv.html").write_text(page("CV · Tarig Salah", body, current="CV", desc="The current CV of Tarig Salah, financial modeller, tailored by role."), encoding="utf-8")
     build_ar(profile, cases, exp, creds, total, logo)
     # old page names keep working
     for old, new in REDIRECTS.items():
@@ -388,7 +410,7 @@ def build_ar(profile, cases, exp, creds, total, logo):
         return f"{d(x['start'])} {T['to']} {d(x['end'])}"
 
     def ar_page(title, body, current, en_href):
-        nav = [(T["nav"]["models"], "../models.html", "models"), (T["nav"]["about"], "about.html", "about"), (T["nav"]["cv"], "../cv/financial-modeler/cv.pdf", "cv")]
+        nav = [(T["nav"]["models"], "../models.html", "models"), (T["nav"]["about"], "about.html", "about"), (T["nav"]["cv"], "../cv.html", "cv")]
         links = "".join(f'<a href="{h}"{" aria-current=page" if k == current else ""}>{e(l)}</a>' for l, h, k in nav)
         return f"""<!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -402,7 +424,7 @@ def build_ar(profile, cases, exp, creds, total, logo):
 <header class="top"><div class="w"><a class="brand" href="index.html">{e(T['name'])}<b>.</b></a><nav>{links}<a href="../{en_href}" lang="en">{e(T['nav']['switch'])}</a></nav></div></header>
 <main>{body}</main>
 <footer><div class="w"><div><div class="brand" style="font-size:26px">{e(T['name'])}<b>.</b></div><small>{e(T['footer_role'])}</small></div><p class="credits" style="flex-basis:100%;order:3" dir="ltr">Space imagery courtesy of NASA and its mission partners; no endorsement is implied. <a href="../credits.html">Image credits</a></p>
-<div><p dir="ltr">{e(p['email'])}</p><p><a href="{e(p['linkedin'])}" dir="ltr">{e(p['linkedin_label'])}</a></p></div></div></footer>
+<div dir="ltr">{contact_lines(p)}<p><a href="{e(p['linkedin'])}" dir="ltr">{e(p['linkedin_label'])}</a></p></div></div></footer>
 </body></html>"""
 
     jobs = "".join(f"""<div class="job">{logo(x, '../')}<div><h3>{e(T['roles'].get(x['role'], x['role']))}</h3><div class="meta">{e(x['company'])} · {e(T['locations'].get(x['location'], x['location']))}</div></div>

@@ -74,7 +74,7 @@ def header_html(p, target):
     return f"""<header>
 <h1>{e(c['name_display'])}</h1>
 <div class="title">{e(target['title'])} | {e(c['credentials_line'])}</div>
-<div class="contact">{e(c['location'])} · {e(c['phone'])} · <a href="mailto:{e(c['email'])}">{e(c['email'])}</a> ·
+<div class="contact">{e(c['location'])} · <a href="tel:{e(c['phone'].replace(' ', ''))}">{e(c['phone'])}</a> · <a href="{e(c.get('whatsapp', ''))}">WhatsApp</a>{f' · <a href="https://t.me/{e(c["telegram"])}">Telegram @{e(c["telegram"])}</a>' if c.get('telegram') else ''} · <a href="mailto:{e(c['email'])}">{e(c['email'])}</a> ·
 <a href="{e(c['linkedin'])}">{e(c['linkedin_label'])}</a> · Portfolio: <a href="{e(c['portfolio'])}">{e(c['portfolio_label'])}</a></div>
 </header>"""
 

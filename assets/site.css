@@ -97,6 +97,8 @@ body{background:#03081A url(space/stars.svg) repeat;background-size:700px 700px}
 .scene{padding:clamp(80px,10vw,130px) 0}
 .scene.contact{text-align:center}.scene.contact h2{font-size:clamp(36px,5vw,60px);text-shadow:0 2px 24px rgba(0,0,0,.7)}
 .credits{font-size:12px;color:var(--soft);line-height:1.6;margin-top:24px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.tab{font:500 13px Inter,sans-serif;color:var(--soft);background:transparent;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 14px;cursor:pointer}.tab.on,.tab:hover{color:#03081A;background:var(--gold);border-color:var(--gold)}
+.cvframe{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5)}.cvframe iframe{display:block;width:100%;height:1500px;border:0}@media(max-width:700px){.cvframe iframe{height:1100px}}
 @media (prefers-reduced-motion: reduce){.drift,.crossing,.float,.glide{animation:none}.crossing{display:none}}
 @media(max-width:900px){.case-hero{grid-template-columns:minmax(0,1fr)}.case-hero .planet{width:min(300px,80%)}}
 @media(max-width:900px){.hero,.two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.map{grid-template-columns:repeat(3,minmax(0,1fr))}.map div{border-bottom:1px solid var(--line)}.band .w{grid-template-columns:repeat(2,minmax(0,1fr))}.band .w>div{border-right:0}}
