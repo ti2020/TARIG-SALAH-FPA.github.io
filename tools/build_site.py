@@ -253,7 +253,7 @@ def build():
     PERSON.update(p)
     FOOT = f"""<footer><div class="w"><div><div class="brand" style="font-size:28px">Tarig Salah <b>Elmubark</b></div>
 <small>Financial modeller · {e(p['location'])}</small></div>
-<div><p>{e(p['email'])}<br>{e(p['phone'])}</p><p><a href="{e(p['linkedin'])}">{e(p['linkedin_label'])}</a></p></div>
+<div><p>{e(p['email'])}</p><p><a href="{e(p['linkedin'])}">{e(p['linkedin_label'])}</a></p></div>
 <p class="credits" style="flex-basis:100%">Space imagery courtesy of NASA and its mission partners, used under NASA's media guidelines; no endorsement is implied. <a href="{{up}}credits.html">Image credits</a></p></div></footer>"""
     shutil.rmtree(OUT / "models", ignore_errors=True)
     (OUT / "models").mkdir(parents=True, exist_ok=True)
@@ -300,7 +300,7 @@ def build():
 <div><b>The checks</b><p>Balance, cash, hard-codes and units, each marked pass or flag.</p></div></div></div></section>
 {scene_section("career", f'<div class="eyebrow"><i>III</i><span>Mission log</span></div><h2>Experience</h2><div class="jobs">{jobs}</div>')}
 <section><div class="w"><div class="eyebrow"><i>IV</i><span>Credentials</span></div><div class="creds">{credhtml}</div></div></section>
-{scene_section("contact", f'<h2>Let’s build the case.</h2><p class="lede" style="margin-inline:auto">{e(p["email"])} · {e(p["phone"])} · Riyadh</p><div class="row" style="justify-content:center"><a class="btn" href="mailto:{e(p["email"])}">Email me</a><a class="btn alt" href="{e(p["linkedin"])}">LinkedIn</a></div>', cls="contact")}"""
+{scene_section("contact", f'<h2>Let’s build the case.</h2><p class="lede" style="margin-inline:auto">{e(p["email"])} · Riyadh</p><div class="row" style="justify-content:center"><a class="btn" href="mailto:{e(p["email"])}">Email me</a><a class="btn alt" href="{e(p["linkedin"])}">LinkedIn</a></div>', cls="contact")}"""
     (OUT / "index.html").write_text(page("Tarig Salah, financial modeller", body, ar_href="ar/index.html", desc="Financial model case studies by Tarig Salah, AFM and CMA, Riyadh."), encoding="utf-8")
 
     plist = "".join(f"""<div class="pm"><span>{e(m['name'].title())}</span><a href="{e(m['video'].split('?')[0].replace('/embed/', '/watch?v='))}">Walkthrough</a></div>""" for m in practice)
@@ -402,7 +402,7 @@ def build_ar(profile, cases, exp, creds, total, logo):
 <header class="top"><div class="w"><a class="brand" href="index.html">{e(T['name'])}<b>.</b></a><nav>{links}<a href="../{en_href}" lang="en">{e(T['nav']['switch'])}</a></nav></div></header>
 <main>{body}</main>
 <footer><div class="w"><div><div class="brand" style="font-size:26px">{e(T['name'])}<b>.</b></div><small>{e(T['footer_role'])}</small></div><p class="credits" style="flex-basis:100%;order:3" dir="ltr">Space imagery courtesy of NASA and its mission partners; no endorsement is implied. <a href="../credits.html">Image credits</a></p>
-<div><p dir="ltr">{e(p['email'])}<br>{e(p['phone'])}</p><p><a href="{e(p['linkedin'])}" dir="ltr">{e(p['linkedin_label'])}</a></p></div></div></footer>
+<div><p dir="ltr">{e(p['email'])}</p><p><a href="{e(p['linkedin'])}" dir="ltr">{e(p['linkedin_label'])}</a></p></div></div></footer>
 </body></html>"""
 
     jobs = "".join(f"""<div class="job">{logo(x, '../')}<div><h3>{e(T['roles'].get(x['role'], x['role']))}</h3><div class="meta">{e(x['company'])} · {e(T['locations'].get(x['location'], x['location']))}</div></div>
