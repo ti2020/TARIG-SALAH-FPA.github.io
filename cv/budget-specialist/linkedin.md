@@ -57,5 +57,23 @@ Credentials: Advanced Financial Modeler (AFM) (Financial Modeling Institute), Ce
 
 - Portfolio website: https://ti2020.github.io/TARIG-SALAH-FPA.github.io/
 - Advanced Financial Modeler (AFM): https://credential.fminstitute.com/c5f070d0-f30d-4c3e-b9bd-1cbe155c338d#acc.j8JVqN46
-- Certified Management Accountant (CMA): https://www.linkedin.com/feed/update/urn:li:activity:7146048732164259842/
+- Certified Management Accountant (CMA): https://www.credly.com/badges/1fcd4a8f-4a04-4fbd-8ffb-2d3aa35053c7/public_url
 - Financial Modeling & Valuation Analyst (FMVA): https://credentials.corporatefinanceinstitute.com/c5223df6-4e57-4950-826d-f01ea7a63693
+
+## Verification links (every certificate)
+
+- Advanced Financial Modeler (AFM) (Financial Modeling Institute): https://credential.fminstitute.com/c5f070d0-f30d-4c3e-b9bd-1cbe155c338d#acc.j8JVqN46
+- Certified Management Accountant (CMA) (IMA): https://www.credly.com/badges/1fcd4a8f-4a04-4fbd-8ffb-2d3aa35053c7/public_url
+- Financial Modeling & Valuation Analyst (FMVA) (CFI): https://credentials.corporatefinanceinstitute.com/c5223df6-4e57-4950-826d-f01ea7a63693
+- Commercial Banking & Credit Analyst (CBCA) (CFI): https://credentials.corporatefinanceinstitute.com/0076c326-a060-40b8-b28c-6542234c6e0d#acc.ngfPTukh
+- Financial Planning & Wealth Management (FPWM) (CFI): https://credentials.corporatefinanceinstitute.com/a6d2caf0-ff85-40d7-8fff-0bdc37853887#acc.YdRhkFtf
+- Data Analytics & Visualization Fundamentals (IMA): https://www.credly.com/badges/5ca7329c-c6f6-4b18-b2be-eac58d8fc09b
+- Investment Foundations Program (CFA Institute): https://basno.com/d3lg2pit
+- Derivatives Fundamentals (CFI): http://credentials.corporatefinanceinstitute.com/ddf353b8-0d74-4143-95af-d95da81cb6c3
+- Investment Banking Job Simulation (JPMorganChase (Forage)): https://www.theforage.com/completion-certificates/Sj7temL583QAYpHXD/YD2kY95RQxQtXxFTS_Sj7temL583QAYpHXD_hRReuoJgGHKfP6WAM_1766391789151_completion_certificate.pdf
+- Operations Job Simulation (Goldman Sachs (Forage)): https://www.theforage.com/completion-certificates/MBA4MnZTNFEoJZGnk/wNge9cjzNTXD2acrv_MBA4MnZTNFEoJZGnk_hRReuoJgGHKfP6WAM_1766406133958_completion_certificate.pdf
+- Audit Job Simulation (EY (Forage)): https://www.theforage.com/completion-certificates/Z3pPDqCPapFTSGBgi/d2mpB4NEF4HQBkbhE_Z3pPDqCPapFTSGBgi_hRReuoJgGHKfP6WAM_1765459016674_completion_certificate.pdf
+- Data Analytics Job Simulation (KPMG Australia (Forage)): https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/KPMG/m7W4GMqeT3bh9Nb2c_KPMG%20Australia_hRReuoJgGHKfP6WAM_1650381939209_completion_certificate.pdf
+- Introduction to Financial Accounting (University of Pennsylvania (Coursera)): https://www.coursera.org/account/accomplishments/records/LBQY6MZ5QVP5
+- More Introduction to Financial Accounting (University of Pennsylvania (Coursera)): https://www.coursera.org/account/accomplishments/records/28H2PK4Q5P6M
+- Learning How to Learn (Deep Teaching Solutions (Coursera)): https://www.coursera.org/account/accomplishments/records/FE23RBLKLWLQ

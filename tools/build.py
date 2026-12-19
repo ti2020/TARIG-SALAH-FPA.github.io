@@ -92,18 +92,34 @@ def jobs_html(p, resume=False):
 
 
 def certs_html(p, resume=False):
+    """Professional certifications first, then job simulations and courses
+    (items with a "kind"). Every item with a "url" gets a Verify link."""
     certs = visible(p["certifications"])
+    main = [c for c in certs if not c.get("kind")]
+    minor = [c for c in certs if c.get("kind")]
+
+    def verify(c, label="Verify"):
+        return f' <a href="{e(c["url"])}">{label}</a>' if c.get("url") else ""
+
     if resume:
-        return "<div>" + " · ".join(
-            f"<b>{e(c['name'])}</b> ({e(c['issuer'])})" for c in certs if c.get("featured")
-        ) + "</div><div style='font-size:9pt;color:#555'>Also: " + ", ".join(
-            e(c["name"]) for c in certs if not c.get("featured")) + "</div>"
+        top = " · ".join(f"<b>{e(c['name'])}</b> ({e(c['issuer'])}){verify(c)}"
+                         for c in main if c.get("featured"))
+        also = ", ".join(
+            (f'<a href="{e(c["url"])}">{e(c["name"])}</a>' if c.get("url") else e(c["name"]))
+            for c in main if not c.get("featured"))
+        return (f"<div class='cert'>{top}</div>"
+                f"<div class='cert' style='font-size:9pt;color:#555'>Also (click to verify): {also}</div>")
     rows = []
-    for c in certs:
+    for c in main:
         status = f" ({e(c['status'])})" if c.get("status") else ""
-        link = f' · <a href="{e(c["url"])}">Verify</a>' if c.get("url") else ""
         extra = f' · <a href="{e(c["extra_url"])}">{e(c["extra_label"])}</a>' if c.get("extra_url") else ""
-        rows.append(f'<div class="cert"><b>{e(c["name"])}</b>{status}, {e(c["issuer"])}{link}{extra}</div>')
+        rows.append(f'<div class="cert"><b>{e(c["name"])}</b>{status}, {e(c["issuer"])} ·{verify(c)}{extra}</div>')
+    if minor:
+        items = ", ".join(
+            (f'<a href="{e(c["url"])}">{e(c.get("short", c["name"]))}</a>' if c.get("url")
+             else e(c.get("short", c["name"]))) for c in minor)
+        rows.append(f'<div class="cert" style="margin-top:4px;font-size:9.4pt"><b>Job simulations &amp; courses</b> '
+                    f'(click to verify): {items}</div>')
     return "\n".join(rows)
 
 
@@ -188,7 +204,7 @@ def build_linkedin(p, models, target):
         "",
         f"Portfolio: {c['portfolio']}",
         "",
-        "Credentials: " + ", ".join(f"{x['name']} ({x['issuer']})" for x in certs) + ".",
+        "Credentials: " + ", ".join(f"{x['name']} ({x['issuer']})" for x in certs if not x.get("kind")) + ".",
         "",
         "## Experience entries",
         "",
@@ -203,6 +219,8 @@ def build_linkedin(p, models, target):
     lines += ["", "## Featured section", "",
               f"- Portfolio website: {c['portfolio']}"]
     lines += [f"- {x['name']}: {x['url']}" for x in certs if x.get("featured") and x.get("url")]
+    lines += ["", "## Verification links (every certificate)", ""]
+    lines += [f"- {x['name']} ({x['issuer']}): {x['url']}" for x in certs if x.get("url")]
     text = "\n".join(lines) + "\n"
     headline = lines[6]
     if len(headline) > 220:

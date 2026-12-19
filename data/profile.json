@@ -135,12 +135,20 @@
   "certifications": [
     {"name": "Advanced Financial Modeler (AFM)", "issuer": "Financial Modeling Institute", "url": "https://credential.fminstitute.com/c5f070d0-f30d-4c3e-b9bd-1cbe155c338d#acc.j8JVqN46", "extra_label": "Alumni listing", "extra_url": "https://fminstitute.com/alumni/?s=Tarig+Salah&post_type=alumni", "featured": true},
     {"name": "Chartered Financial Modeler (CFM)", "issuer": "Financial Modeling Institute", "status": "Candidate", "hidden": true},
-    {"name": "Certified Management Accountant (CMA)", "issuer": "IMA", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7146048732164259842/", "featured": true},
+    {"name": "Certified Management Accountant (CMA)", "issuer": "IMA", "url": "https://www.credly.com/badges/1fcd4a8f-4a04-4fbd-8ffb-2d3aa35053c7/public_url", "featured": true},
     {"name": "Financial Modeling & Valuation Analyst (FMVA)", "issuer": "CFI", "url": "https://credentials.corporatefinanceinstitute.com/c5223df6-4e57-4950-826d-f01ea7a63693", "featured": true},
     {"name": "Commercial Banking & Credit Analyst (CBCA)", "issuer": "CFI", "url": "https://credentials.corporatefinanceinstitute.com/0076c326-a060-40b8-b28c-6542234c6e0d#acc.ngfPTukh"},
     {"name": "Financial Planning & Wealth Management (FPWM)", "issuer": "CFI", "url": "https://credentials.corporatefinanceinstitute.com/a6d2caf0-ff85-40d7-8fff-0bdc37853887#acc.YdRhkFtf"},
     {"name": "Data Analytics & Visualization Fundamentals", "issuer": "IMA", "url": "https://www.credly.com/badges/5ca7329c-c6f6-4b18-b2be-eac58d8fc09b"},
-    {"name": "Investment Foundations Program", "issuer": "CFA Institute", "url": "https://basno.com/d3lg2pit"}
+    {"name": "Investment Foundations Program", "issuer": "CFA Institute", "url": "https://basno.com/d3lg2pit"},
+    {"name": "Derivatives Fundamentals", "short": "Derivatives Fundamentals (CFI)", "issuer": "CFI", "kind": "course", "date": "Jan 2023", "url": "http://credentials.corporatefinanceinstitute.com/ddf353b8-0d74-4143-95af-d95da81cb6c3"},
+    {"name": "Investment Banking Job Simulation", "short": "JPMorganChase IB (Forage)", "issuer": "JPMorganChase (Forage)", "kind": "simulation", "date": "Dec 2025", "url": "https://www.theforage.com/completion-certificates/Sj7temL583QAYpHXD/YD2kY95RQxQtXxFTS_Sj7temL583QAYpHXD_hRReuoJgGHKfP6WAM_1766391789151_completion_certificate.pdf"},
+    {"name": "Operations Job Simulation", "short": "Goldman Sachs Operations (Forage)", "issuer": "Goldman Sachs (Forage)", "kind": "simulation", "date": "Dec 2025", "url": "https://www.theforage.com/completion-certificates/MBA4MnZTNFEoJZGnk/wNge9cjzNTXD2acrv_MBA4MnZTNFEoJZGnk_hRReuoJgGHKfP6WAM_1766406133958_completion_certificate.pdf"},
+    {"name": "Audit Job Simulation", "short": "EY Audit (Forage)", "issuer": "EY (Forage)", "kind": "simulation", "date": "Dec 2025", "url": "https://www.theforage.com/completion-certificates/Z3pPDqCPapFTSGBgi/d2mpB4NEF4HQBkbhE_Z3pPDqCPapFTSGBgi_hRReuoJgGHKfP6WAM_1765459016674_completion_certificate.pdf"},
+    {"name": "Data Analytics Job Simulation", "short": "KPMG Data Analytics (Forage)", "issuer": "KPMG Australia (Forage)", "kind": "simulation", "date": "Apr 2022", "url": "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/KPMG/m7W4GMqeT3bh9Nb2c_KPMG%20Australia_hRReuoJgGHKfP6WAM_1650381939209_completion_certificate.pdf"},
+    {"name": "Introduction to Financial Accounting", "short": "Intro to Financial Accounting (Wharton)", "issuer": "University of Pennsylvania (Coursera)", "kind": "course", "date": "Aug 2019", "url": "https://www.coursera.org/account/accomplishments/records/LBQY6MZ5QVP5"},
+    {"name": "More Introduction to Financial Accounting", "short": "More Intro to Financial Accounting (Wharton)", "issuer": "University of Pennsylvania (Coursera)", "kind": "course", "date": "Feb 2020", "url": "https://www.coursera.org/account/accomplishments/records/28H2PK4Q5P6M"},
+    {"name": "Learning How to Learn", "short": "Learning How to Learn (Coursera)", "issuer": "Deep Teaching Solutions (Coursera)", "kind": "course", "date": "Mar 2020", "url": "https://www.coursera.org/account/accomplishments/records/FE23RBLKLWLQ"}
   ],
 
   "skills": {
