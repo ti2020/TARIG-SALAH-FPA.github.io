@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#03081A">
+<title>CV · Tarig Salah</title>
+<meta name="claude:search" content="Personal portfolio website of a financial modeller. Visitors browse case studies of three-statement financial models with scenario charts, assumptions and integrity checks, plus experience and credentials. A space observatory: real NASA images of nebulae and planets, a moon drifting across the sky, deep navy pages with warm white serif type and gold hairlines; every financial model is shown as its own planet.">
+<meta name="description" content="The current CV of Tarig Salah, financial modeller, tailored by role.">
+<meta property="og:title" content="CV · Tarig Salah"><meta property="og:description" content="The current CV of Tarig Salah, financial modeller, tailored by role.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css"></head><body>
+<header class="top"><div class="w"><a class="brand" href="index.html">Tarig Salah <b>Elmubark</b></a><nav><a href="models.html">Models</a><a href="about.html">About</a><a href="cv.html" aria-current=page>CV</a></nav></div></header>
+<main><section><div class="w"><div class="eyebrow"><i>CV</i><span>Always the current version</span></div><h1>Curriculum vitae</h1>
+<p class="lede">The CV below is rebuilt from the same source as this site, so it is always up to date. Pick the role it is tailored for, then read it here or download the PDF.</p>
+<div class="tabs" role="tablist"><button type="button" class="tab on" data-role="financial-modeler">Financial Modeler</button><button type="button" class="tab" data-role="fpa">Financial Planning &amp; Analysis</button><button type="button" class="tab" data-role="financial-analyst">Financial Analyst</button><button type="button" class="tab" data-role="cost-analyst">Cost Analyst</button><button type="button" class="tab" data-role="budget-specialist">Budget Specialist</button><button type="button" class="tab" data-role="credit-risk">Credit Risk Analyst</button><button type="button" class="tab" data-role="finance-controller">Finance Controller</button></div>
+<div class="row" style="margin:18px 0"><a class="btn" id="cvpdf" href="cv/financial-modeler/cv.pdf">Download PDF</a><a class="btn alt" id="cvres" href="cv/financial-modeler/resume.pdf">One-page resume</a></div>
+<div class="cvframe"><iframe id="cvdoc" title="Curriculum vitae" src="cv/financial-modeler/cv.html" loading="lazy"></iframe></div></div></section>
+<script>document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){var r=b.dataset.role;document.querySelectorAll('.tab').forEach(function(x){x.classList.toggle('on',x===b)});document.getElementById('cvdoc').src='cv/'+r+'/cv.html';document.getElementById('cvpdf').href='cv/'+r+'/cv.pdf';document.getElementById('cvres').href='cv/'+r+'/resume.pdf';})})</script></main>
+<footer><div class="w"><div><div class="brand" style="font-size:28px">Tarig Salah <b>Elmubark</b></div>
+<small>Financial modeller · Riyadh, Saudi Arabia</small></div>
+<div><p><a href="mailto:Tarig.Salah@outlook.com">Tarig.Salah@outlook.com</a><br><a href="tel:+966501147273">+966 50 114 7273</a> · <a href="https://wa.me/966501147273">WhatsApp</a></p><p><a href="https://www.linkedin.com/in/tarig97">linkedin.com/in/tarig97</a></p></div>
+<p class="credits" style="flex-basis:100%">Space imagery courtesy of NASA and its mission partners, used under NASA's media guidelines; no endorsement is implied. <a href="credits.html">Image credits</a></p></div></footer>
+</body></html>
