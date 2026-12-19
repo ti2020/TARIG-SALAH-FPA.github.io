@@ -1,0 +1,221 @@
+{
+ "slug": "parker",
+ "name": "Parker",
+ "listing_name": "PARKER",
+ "type": "Three-statement forecast",
+ "sector": "Commercial property rental",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "July 2025",
+ "units": "$ millions",
+ "history": [
+  2017,
+  2018,
+  2019
+ ],
+ "forecast": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "question": "How much revolver does a landlord need to fund new properties while paying dividends?",
+ "summary": "A five-year forecast for a property owner: number of buildings, occupancy, lettable space and rent per square foot drive revenue; capex, debt, preferred shares and a revolver close the model.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Assumptions",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2020 to 2024, 5 years"
+  ],
+  [
+   "Units",
+   "$ millions"
+  ],
+  [
+   "Scenario drivers",
+   "New properties, rent growth and cost inflation"
+  ],
+  [
+   "Best and worse case",
+   "±10% on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "Revenue": {
+   "Base": [
+    1555.4,
+    1652.3,
+    1718.0,
+    1766.6,
+    1816.5,
+    1912.1,
+    2010.8,
+    2112.7
+   ],
+   "Best": [
+    1555.4,
+    1652.3,
+    1718.0,
+    1784.3,
+    1852.8,
+    1968.1,
+    2087.6,
+    2195.8
+   ],
+   "Worse": [
+    1555.4,
+    1652.3,
+    1718.0,
+    1763.1,
+    1809.4,
+    1871.4,
+    1935.1,
+    2000.5
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    790.1,
+    812.6,
+    844.8,
+    871.4,
+    903.3,
+    967.2,
+    1033.3,
+    1101.9
+   ],
+   "Best": [
+    790.1,
+    812.6,
+    844.8,
+    883.6,
+    928.2,
+    1005.5,
+    1086.0,
+    1159.0
+   ],
+   "Worse": [
+    790.1,
+    812.6,
+    844.8,
+    869.0,
+    898.7,
+    939.5,
+    981.4,
+    1024.7
+   ]
+  },
+  "Net income": {
+   "Base": [
+    343.1,
+    345.9,
+    343.3,
+    467.1,
+    473.2,
+    495.5,
+    522.4,
+    545.5
+   ],
+   "Best": [
+    343.1,
+    345.9,
+    343.3,
+    470.8,
+    480.8,
+    507.2,
+    538.6,
+    563.3
+   ],
+   "Worse": [
+    343.1,
+    345.9,
+    343.3,
+    466.4,
+    471.6,
+    486.8,
+    506.7,
+    522.2
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "Cash stays at zero from 2020 and the revolver funds the gap, peaking at $340m in 2021.",
+  "EBITDA rises from $871m in 2020 to $1.10bn in 2024 in the base case.",
+  "The worse case trims 2024 EBITDA by 7%, to $1.02bn."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2017 to 2024), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves new properties, rent growth and cost inflation together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver covers every shortfall, so cash never drops below zero in any case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  }
+ ],
+ "review_log": [
+  "Space per property was pasted as a number in every forecast year; it now links to the 2019 calculation.",
+  "Common shares on the balance sheet were locked to 2020 (absolute reference); they now roll forward each year.",
+  "2 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would add a loan-to-value test, which is how lenders size debt for property owners.",
+ "downloads": {
+  "pdf": "files/parker-model.pdf",
+  "video": "https://www.youtube.com/watch?v=WqaiiSbrij0"
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "fast-moving",
+ "name": "Fast Moving Inc.",
+ "listing_name": "FAST MOVING",
+ "type": "Three-statement forecast",
+ "sector": "Consumer goods distribution",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "August 2025",
+ "units": "€ millions",
+ "history": [
+  2017,
+  2018,
+  2019
+ ],
+ "forecast": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "question": "Is a low-margin distributor still viable if prices fall, and how quickly does it burn its cash?",
+ "summary": "A five-year forecast for a distributor with price, freight and warehousing per unit, volume capped by capacity, and a revolver that only draws once opening cash is used.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Assumptions",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2020 to 2024, 5 years"
+  ],
+  [
+   "Units",
+   "€ millions"
+  ],
+  [
+   "Scenario drivers",
+   "Average price, volume growth and cost inflation"
+  ],
+  [
+   "Best and worse case",
+   "±22% on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "Revenue": {
+   "Base": [
+    445.8,
+    466.6,
+    491.5,
+    427.0,
+    485.2,
+    514.3,
+    547.7,
+    552.9
+   ],
+   "Best": [
+    445.8,
+    466.6,
+    491.5,
+    543.1,
+    631.7,
+    661.4,
+    670.7,
+    676.8
+   ],
+   "Worse": [
+    445.8,
+    466.6,
+    491.5,
+    318.4,
+    353.3,
+    370.5,
+    390.5,
+    409.4
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    36.2,
+    36.8,
+    38.7,
+    21.3,
+    30.8,
+    31.4,
+    34.4,
+    29.2
+   ],
+   "Best": [
+    36.2,
+    36.8,
+    38.7,
+    122.7,
+    149.1,
+    151.4,
+    148.3,
+    141.7
+   ],
+   "Worse": [
+    36.2,
+    36.8,
+    38.7,
+    -72.8,
+    -74.2,
+    -77.6,
+    -79.4,
+    -83.3
+   ]
+  },
+  "Net income": {
+   "Base": [
+    2.1,
+    1.9,
+    1.9,
+    -3.7,
+    0.9,
+    -1.0,
+    0.1,
+    -4.6
+   ],
+   "Best": [
+    2.1,
+    1.9,
+    1.9,
+    69.5,
+    87.2,
+    88.6,
+    87.6,
+    84.3
+   ],
+   "Worse": [
+    2.1,
+    1.9,
+    1.9,
+    -72.0,
+    -77.1,
+    -84.5,
+    -89.8,
+    -96.7
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "The base case is close to break-even: net income moves between a €4.6m loss and a €0.9m profit.",
+  "In the worse case price falls below unit cost, EBITDA turns negative (about -€83m in 2024) and the revolver funds the losses.",
+  "In the best case EBITDA reaches €142m by 2024 and cash builds to €196m."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2017 to 2024), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves average price, volume growth and cost inflation together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver covers every shortfall, so cash never drops below zero in any case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  }
+ ],
+ "review_log": [
+  "Revolver looked at the change in cash instead of the opening cash balance, so the company borrowed while holding $33.8m of idle cash. Opening cash is now used first.",
+  "Best/worse inflation only flexed 2020 (relative reference); it now flexes every year.",
+  "A 15% volume fall became a 18% fall in the best case; scenarios now move growth up or down by the same share whatever its sign.",
+  "Income statement ratios for 2020 to 2024 were pasted numbers; they are now formulas.",
+  "7 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would add a break-even price line, because the business swings from loss to profit on price alone.",
+ "downloads": {
+  "pdf": "files/fast-moving-model.pdf",
+  "video": "https://www.youtube.com/watch?v=1Li2IFyN5d0"
+ }
+}

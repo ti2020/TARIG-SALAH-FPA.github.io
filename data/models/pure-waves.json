@@ -1,0 +1,219 @@
+{
+ "slug": "pure-waves",
+ "name": "PureWave Sips",
+ "listing_name": "PURE WAVES",
+ "type": "Three-statement forecast",
+ "sector": "Beverages",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "September 2025",
+ "units": "$ millions",
+ "history": [
+  2021,
+  2022,
+  2023
+ ],
+ "forecast": [
+  2024,
+  2025,
+  2026,
+  2027,
+  2028
+ ],
+ "question": "Can a drinks maker fund a large capacity build-out, and when does the revolver get repaid?",
+ "summary": "A five-year forecast for a beverage producer with per-unit costs (labour, utilities and materials), a capex programme and a revolver that holds cash at a $10m minimum.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Assumption",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2024 to 2028, 5 years"
+  ],
+  [
+   "Units",
+   "$ millions"
+  ],
+  [
+   "Scenario drivers",
+   "Price, volume and cost inflation"
+  ],
+  [
+   "Best and worse case",
+   "±12% on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026,
+   2027,
+   2028
+  ],
+  "Revenue": {
+   "Base": [
+    3513.4,
+    3877.1,
+    4212.1,
+    4542.4,
+    4674.0,
+    4940.6,
+    5624.3,
+    6483.7
+   ],
+   "Best": [
+    3513.4,
+    3877.1,
+    4212.1,
+    4556.6,
+    4703.4,
+    4987.6,
+    5696.4,
+    6588.9
+   ],
+   "Worse": [
+    3513.4,
+    3877.1,
+    4212.1,
+    4040.4,
+    4144.1,
+    4364.7,
+    4945.6,
+    5674.5
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    413.9,
+    450.8,
+    597.8,
+    717.4,
+    734.2,
+    789.1,
+    1021.7,
+    1498.8
+   ],
+   "Best": [
+    413.9,
+    450.8,
+    597.8,
+    720.4,
+    738.3,
+    792.4,
+    1026.5,
+    1531.2
+   ],
+   "Worse": [
+    413.9,
+    450.8,
+    597.8,
+    500.1,
+    510.4,
+    554.7,
+    753.1,
+    1150.5
+   ]
+  },
+  "Net income": {
+   "Base": [
+    114.2,
+    136.1,
+    282.1,
+    387.0,
+    391.1,
+    418.9,
+    562.7,
+    871.0
+   ],
+   "Best": [
+    114.2,
+    136.1,
+    282.1,
+    389.0,
+    393.7,
+    421.0,
+    565.7,
+    892.1
+   ],
+   "Worse": [
+    114.2,
+    136.1,
+    282.1,
+    245.5,
+    243.5,
+    261.6,
+    380.0,
+    632.7
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "Cash sits at the $10m minimum from 2024 to 2028 while the revolver funds the build-out, drawing $548m by 2027.",
+  "EBITDA almost doubles from $717m in 2024 to $1.5bn in 2028 as new capacity comes on line, and the revolver starts to be repaid in 2028.",
+  "The worse case cuts 2028 EBITDA by about a quarter, to $1.15bn."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2021 to 2028), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves price, volume and cost inflation together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver keeps cash at the $10m minimum in every case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  }
+ ],
+ "review_log": [
+  "1 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would add a debt-to-EBITDA covenant test, since the revolver peaks before the new capacity pays back.",
+ "downloads": {
+  "pdf": "files/pure-waves-model.pdf",
+  "video": "https://www.youtube.com/watch?v=oqgng9J-hh0"
+ }
+}

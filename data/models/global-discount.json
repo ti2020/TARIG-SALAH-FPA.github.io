@@ -1,0 +1,199 @@
+{
+ "slug": "global-discount",
+ "name": "Global Discount",
+ "listing_name": "GLOBAL DISCOUNT",
+ "type": "Three-statement forecast",
+ "sector": "Discount retail",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "2025",
+ "units": "$ millions",
+ "history": [
+  2017
+ ],
+ "forecast": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022
+ ],
+ "question": "How much cash does a discount retailer need while it opens stores, buys back shares and repays debt, and does it ever run out?",
+ "summary": "A four-year store-based forecast: store count and sales per square foot drive revenue, cost per store drives operating costs, and debt, equity and revolver schedules close the balance sheet.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Assumptions",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2018 to 2022, 5 years"
+  ],
+  [
+   "Units",
+   "$ millions"
+  ],
+  [
+   "Scenario drivers",
+   "Store growth, sales per square foot and cost inflation"
+  ],
+  [
+   "Best and worse case",
+   "±27% on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "Revenue": {
+   "Base": [
+    2963.2,
+    3100.1,
+    3223.5,
+    3333.5,
+    3443.7,
+    3553.9
+   ],
+   "Best": [
+    2963.2,
+    3138.4,
+    3294.8,
+    3435.2,
+    3575.8,
+    3716.5
+   ],
+   "Worse": [
+    2963.2,
+    3064.5,
+    3155.0,
+    3234.7,
+    3314.4,
+    3394.3
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    703.3,
+    715.0,
+    729.1,
+    733.3,
+    734.4,
+    732.4
+   ],
+   "Best": [
+    703.3,
+    724.3,
+    740.5,
+    743.6,
+    741.6,
+    734.2
+   ],
+   "Worse": [
+    703.3,
+    706.8,
+    718.1,
+    722.4,
+    725.0,
+    726.0
+   ]
+  },
+  "Net income": {
+   "Base": [
+    445.6,
+    450.1,
+    457.2,
+    461.2,
+    461.4,
+    458.4
+   ],
+   "Best": [
+    445.6,
+    456.8,
+    465.4,
+    468.7,
+    466.6,
+    459.8
+   ],
+   "Worse": [
+    445.6,
+    444.2,
+    449.3,
+    453.4,
+    454.6,
+    453.9
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "In 2018 the company spends $200m on buybacks and $200m on fixed-debt repayment, so it draws $325m on the revolver to keep cash at zero.",
+  "The revolver is fully repaid by 2020 and cash builds to $362m by 2022.",
+  "Margins are steady: EBITDA stays between $715m and $735m a year in every case, so funding, not profit, is the risk."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2017 to 2022), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves store growth, sales per square foot and cost inflation together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver covers every shortfall, so cash never drops below zero in any case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  }
+ ],
+ "review_log": [
+  "Revolver schedule added preferred dividends back instead of paying them, so the model drew too little revolver and ended 2018 and 2019 with cash of -$8.5m. Dividends are now both deducted.",
+  "Working-capital days were typed into MODEL; they now link to ASSUMPTIONS.",
+  "4 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would set a minimum cash balance instead of letting cash touch zero, since a retailer needs till and store float.",
+ "downloads": {
+  "pdf": "files/global-discount-model.pdf",
+  "video": "https://www.youtube.com/watch?v=ZFSRP28kLkw"
+ }
+}

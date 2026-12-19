@@ -1,0 +1,256 @@
+{
+  "slug": "henderson-manufacture",
+  "name": "Henderson Manufacture",
+  "listing_name": "HENDERSON",
+  "type": "Three-statement forecast",
+  "sector": "Manufacturing",
+  "standard": "FMI Advanced Financial Modeler (AFM) case",
+  "built": "May 2025",
+  "units": "$ millions",
+  "history": [
+    2019,
+    2020,
+    2021
+  ],
+  "forecast": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "question": "How do price, volume and cost-inflation shocks move Henderson's earnings and funding needs over five years, and when does the company lean on its revolver?",
+  "summary": "A five-year integrated income statement, balance sheet and cash flow for a single-product manufacturer running close to a 420,000-unit capacity ceiling. One switch flips the whole model between base, best and worse cases.",
+  "sheets": [
+    {
+      "name": "Cover",
+      "role": "Purpose, author, date"
+    },
+    {
+      "name": "Assumptions",
+      "role": "Prices, costs, tax, interest, working-capital days, capex"
+    },
+    {
+      "name": "Scenarios",
+      "role": "One switch: base, best (+4% price), worse (-4% price)"
+    },
+    {
+      "name": "Model",
+      "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+    },
+    {
+      "name": "Actuals",
+      "role": "2019 to 2021 reported statements"
+    },
+    {
+      "name": "Summary",
+      "role": "Revenue, EBITDA and net income for all three cases"
+    }
+  ],
+  "assumptions": [
+    [
+      "Forecast start",
+      "2022, five years"
+    ],
+    [
+      "Maximum capacity",
+      "420,000 units"
+    ],
+    [
+      "Sales price, base case",
+      "$725 to $825 per unit"
+    ],
+    [
+      "Best and worse case price",
+      "+4% and -4% on base"
+    ],
+    [
+      "Volume growth, base case",
+      "4% to 5% a year"
+    ],
+    [
+      "Cost inflation, base case",
+      "2.0% to 2.5% a year"
+    ],
+    [
+      "Corporate tax rate",
+      "35%"
+    ],
+    [
+      "Interest on term debt and revolver",
+      "6%"
+    ],
+    [
+      "Dividend payout",
+      "20% of net income"
+    ],
+    [
+      "Capex",
+      "$16m rising to $18m a year"
+    ],
+    [
+      "Receivable days",
+      "45 falling to 40"
+    ],
+    [
+      "Inventory days",
+      "70 falling to 55"
+    ]
+  ],
+  "series": {
+    "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "Revenue": {
+      "Base": [
+        213.5,
+        236.6,
+        204.8,
+        252.4,
+        233.6,
+        281.2,
+        281.2,
+        268.2
+      ],
+      "Best": [
+        213.5,
+        236.6,
+        204.8,
+        264.1,
+        244.6,
+        297.2,
+        297.5,
+        281.5
+      ],
+      "Worse": [
+        213.5,
+        236.6,
+        204.8,
+        238.4,
+        220.2,
+        262.6,
+        259.9,
+        244.7
+      ]
+    },
+    "EBITDA": {
+      "Base": [
+        50.2,
+        68.4,
+        33.1,
+        59.4,
+        35.7,
+        74.2,
+        63.5,
+        40.2
+      ],
+      "Best": [
+        50.2,
+        68.4,
+        33.1,
+        71.0,
+        47.2,
+        89.7,
+        80.4,
+        56.7
+      ],
+      "Worse": [
+        50.2,
+        68.4,
+        33.1,
+        46.5,
+        22.6,
+        56.2,
+        44.2,
+        20.7
+      ]
+    },
+    "Net income": {
+      "Base": [
+        14.1,
+        23.7,
+        2.2,
+        20.1,
+        4.9,
+        30.3,
+        23.8,
+        8.9
+      ],
+      "Best": [
+        14.1,
+        23.7,
+        2.2,
+        27.8,
+        12.7,
+        40.9,
+        35.6,
+        20.9
+      ],
+      "Worse": [
+        14.1,
+        23.7,
+        2.2,
+        11.6,
+        -4.0,
+        17.8,
+        10.1,
+        -5.4
+      ]
+    }
+  },
+  "headline_chart": "EBITDA",
+  "findings": [
+    "Price is the lever that matters: a 4% price move swings 2026 EBITDA from $20.7m in the worse case to $56.7m in the best case.",
+    "In the worse case the company posts net losses in 2023 and 2026 ($4.0m and $5.4m), so no dividend is paid in those years.",
+    "In the worse case the revolver draws every year, $87m in total by 2026, and cash never drops below zero."
+  ],
+  "checks": [
+    {
+      "status": "pass",
+      "name": "Balance sheet balances",
+      "detail": "Assets equal liabilities plus equity in every year and every scenario (check row is zero, 2019 to 2026)."
+    },
+    {
+      "status": "pass",
+      "name": "One scenario switch",
+      "detail": "A single input drives price, volume and cost inflation together, so cases can't be mixed."
+    },
+    {
+      "status": "pass",
+      "name": "Inputs kept apart",
+      "detail": "No hard-coded numbers in the forecast columns of the Model sheet (checked cell by cell); every input sits on Assumptions or Scenarios."
+    },
+    {
+      "status": "pass",
+      "name": "Cash never negative",
+      "detail": "Fixed in review: the revolver test added dividends to free cash flow instead of subtracting them. With the sign corrected, the revolver covers every shortfall and cash stays at or above zero in all three cases."
+    },
+    {
+      "status": "pass",
+      "name": "Summary matches the model",
+      "detail": "Summary values for all three cases were recalculated from the corrected model."
+    },
+    {
+      "status": "pass",
+      "name": "Labels and spelling",
+      "detail": "Cover, assumption and schedule labels proofread (Scenarios, Research, Corporate, Advanced and others)."
+    }
+  ],
+  "improve": "Next I would add a minimum-cash balance and a sensitivity table of 2026 EBITDA against price and volume, so a reader can see the break-even price at a glance.",
+  "downloads": {
+    "pdf": "files/henderson-manufacture-model.pdf",
+    "video": "https://www.youtube.com/watch?v=xGWlE_y2vpQ"
+  },
+  "review_log": [
+    "Revolver: dividends now reduce free cash flow (Model sheet, row 304), which removed negative cash in 2022, 2024 and 2025 of the worse case.",
+    "Summary sheet refreshed for base, best and worse cases.",
+    "Over twenty labels corrected; author name matched to the CV."
+  ]
+}
