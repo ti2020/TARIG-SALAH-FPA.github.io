@@ -3,9 +3,9 @@
  * Provides admin-only interface for updating CV links
  */
 
-// Admin configuration - Change this to your desired password
-const ADMIN_PASSWORD = 'tarig2030'; // Change this to a secure password
-const ADMIN_EMAIL = 'tarig.ti.salah@gmail.com'; // Your email for password reset
+// Admin login is disabled on the public site. A static GitHub Pages site cannot
+// keep a password secret: anything in this file is readable by every visitor.
+// Content is edited in the repository (data/profile.json, models.json) instead.
 const ADMIN_SESSION_KEY = 'admin_session_token';
 const ADMIN_SESSION_DURATION = 24 * 60 * 60 * 1000; // 24 hours in milliseconds
 
@@ -35,14 +35,7 @@ function isAdminAuthenticated() {
  * Authenticate admin with password
  */
 function authenticateAdmin(password) {
-    if (password === ADMIN_PASSWORD) {
-        const sessionData = {
-            timestamp: Date.now(),
-            authenticated: true
-        };
-        localStorage.setItem(ADMIN_SESSION_KEY, JSON.stringify(sessionData));
-        return true;
-    }
+    // Disabled: see note at the top of this file.
     return false;
 }
 
@@ -138,47 +131,8 @@ function handleAdminLogin() {
  * Handle forgot password request
  */
 function handleForgotPassword() {
-    const email = document.getElementById('resetEmail').value.trim();
-    
-    if (!email) {
-        alert('Please enter your email address');
-        return;
-    }
-    
-    if (email === ADMIN_EMAIL) {
-        // Show reset instructions
-        const resetInstructions = `
-✅ Email Verified!
-
-Your password reset instructions have been sent to:
-${ADMIN_EMAIL}
-
-📧 RESET INSTRUCTIONS:
-
-Since this is a static website, you'll need to reset your password directly:
-
-1. Go to your GitHub repository: ti2020/TARIG-SALAH-FPA.github.io
-2. Open the 'admin.js' file
-3. Find line 7: const ADMIN_PASSWORD = 'tarig2030';
-4. Change 'tarig2030' to your new password
-5. Commit the changes with message: "Update admin password"
-6. Your new password will be active immediately!
-
-🔒 SECURITY TIP:
-Use a strong password with uppercase, lowercase, numbers, and special characters.
-Example: MyNewPass2024!
-
-Questions? Check the ADMIN_GUIDE.md file in your repository.
-        `;
-        
-        alert(resetInstructions);
-        hideForgotPasswordModal();
-        hideAdminLogin();
-        document.getElementById('resetEmail').value = '';
-    } else {
-        alert('Email not recognized. Please enter the correct email address.');
-        document.getElementById('resetEmail').value = '';
-    }
+    alert('Admin login is disabled on the public site. Edit content in the GitHub repository instead.');
+    hideForgotPasswordModal();
 }
 
 /**
