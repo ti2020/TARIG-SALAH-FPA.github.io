@@ -1,0 +1,223 @@
+{
+ "slug": "transatlantic",
+ "name": "Transatlantic Co.",
+ "listing_name": "TRANSATLANTIC",
+ "type": "Three-statement forecast",
+ "sector": "Rail freight",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "October 2025",
+ "units": "$ millions",
+ "history": [
+  2015,
+  2016,
+  2017
+ ],
+ "forecast": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022
+ ],
+ "question": "Can a freight railway near its 3 million carload capacity keep growing EBITDA, and how hard does it lean on its revolver while it repays debt and buys back shares?",
+ "summary": "A five-year integrated forecast for a rail operator, built from carload volume against track capacity, freight and non-freight revenue, and a cost base split into fixed and variable parts. One switch moves every driver to the base, best or worse case.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Assumptions",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2018 to 2022, 5 years"
+  ],
+  [
+   "Units",
+   "$ millions"
+  ],
+  [
+   "Scenario drivers",
+   "Freight price, carload volume and cost inflation"
+  ],
+  [
+   "Best and worse case",
+   "+25% best, -30% worse on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "Revenue": {
+   "Base": [
+    6712.0,
+    6232.0,
+    6554.0,
+    6814.1,
+    7084.6,
+    7365.9,
+    7658.6,
+    7963.0
+   ],
+   "Best": [
+    6712.0,
+    6232.0,
+    6554.0,
+    6879.2,
+    7220.7,
+    7579.4,
+    7956.2,
+    8351.9
+   ],
+   "Worse": [
+    6712.0,
+    6232.0,
+    6554.0,
+    6736.4,
+    6923.8,
+    7116.5,
+    7314.6,
+    7518.3
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    3283.0,
+    3218.0,
+    3454.0,
+    3745.0,
+    3935.0,
+    4133.4,
+    4340.5,
+    4556.7
+   ],
+   "Best": [
+    3283.0,
+    3218.0,
+    3454.0,
+    3823.6,
+    4098.6,
+    4388.8,
+    4694.9,
+    5017.8
+   ],
+   "Worse": [
+    3283.0,
+    3218.0,
+    3454.0,
+    3657.7,
+    3754.8,
+    3854.3,
+    3956.3,
+    4060.8
+   ]
+  },
+  "Net income": {
+   "Base": [
+    1352.0,
+    1599.0,
+    2405.0,
+    1904.3,
+    1986.3,
+    2073.7,
+    2213.9,
+    2364.5
+   ],
+   "Best": [
+    1352.0,
+    1599.0,
+    2405.0,
+    1959.3,
+    2102.1,
+    2256.6,
+    2471.1,
+    2690.3
+   ],
+   "Worse": [
+    1352.0,
+    1599.0,
+    2405.0,
+    1843.2,
+    1858.8,
+    1873.5,
+    1934.6,
+    2001.2
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "Even in the worse case EBITDA keeps rising, from $3.45bn in 2017 to $4.06bn in 2022, because usage climbs from 88% to almost 100% of capacity.",
+  "Debt repayments and buybacks pull cash to the $55m floor in 2018 to 2020, so the revolver balance peaks at $979m in 2019 and is fully repaid by 2022.",
+  "The gap between best and worse case 2022 EBITDA is $957m, driven mostly by price."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2015 to 2022), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves freight price, carload volume and cost inflation together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver covers every shortfall, so cash never drops below zero in any case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  }
+ ],
+ "review_log": [
+  "Working-capital day labels on ASSUMPTIONS sat one row above their numbers; relabelled so each input names what it drives.",
+  "Working-capital days for 2019 to 2022 were typed into MODEL; they now link to ASSUMPTIONS like 2018 does.",
+  "Rail capacity (3,000,000 carloads) was typed into MODEL; it is now an input on ASSUMPTIONS.",
+  "Worse-case price and volume growth were built from the best case; they now flex the base case.",
+  "6 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would add a capacity-expansion option, because the base case reaches 99% usage by 2022 and growth after that needs new track or rolling stock.",
+ "downloads": {
+  "pdf": "files/transatlantic-model.pdf",
+  "video": "https://www.youtube.com/watch?v=2l3uoIOS0F0"
+ }
+}

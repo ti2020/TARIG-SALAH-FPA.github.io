@@ -1,0 +1,221 @@
+{
+ "slug": "etd-homes",
+ "name": "ETD Homes",
+ "listing_name": "ETD",
+ "type": "Three-statement forecast",
+ "sector": "Residential property",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "October 2025",
+ "units": "$ millions",
+ "history": [
+  2022,
+  2023,
+  2024
+ ],
+ "forecast": [
+  2025,
+  2026,
+  2027,
+  2028,
+  2029
+ ],
+ "question": "How does a home-rental company fund new homes and preferred dividends, and how high does its revolver go?",
+ "summary": "A five-year forecast for a residential landlord: homes, space and rent per square foot drive revenue; capex, depreciation by vintage, fixed and variable debt, preferred shares and a revolver close the model.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Assumptions",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2025 to 2029, 5 years"
+  ],
+  [
+   "Units",
+   "$ millions"
+  ],
+  [
+   "Scenario drivers",
+   "Rent per square foot, new homes and inflation"
+  ],
+  [
+   "Best and worse case",
+   "±25% on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2022,
+   2023,
+   2024,
+   2025,
+   2026,
+   2027,
+   2028,
+   2029
+  ],
+  "Revenue": {
+   "Base": [
+    2197.0,
+    2598.4,
+    2805.9,
+    2308.7,
+    2374.3,
+    2501.2,
+    2632.2,
+    2767.5
+   ],
+   "Best": [
+    2197.0,
+    2598.4,
+    2805.9,
+    2339.2,
+    2436.9,
+    2598.6,
+    2766.8,
+    2941.8
+   ],
+   "Worse": [
+    2197.0,
+    2598.4,
+    2805.9,
+    2278.4,
+    2312.5,
+    2405.9,
+    2501.6,
+    2599.5
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    1062.4,
+    1343.3,
+    1501.8,
+    1030.7,
+    1070.5,
+    1150.3,
+    1233.3,
+    1319.3
+   ],
+   "Best": [
+    1062.4,
+    1343.3,
+    1501.8,
+    1058.8,
+    1128.8,
+    1241.8,
+    1360.5,
+    1484.9
+   ],
+   "Worse": [
+    1062.4,
+    1343.3,
+    1501.8,
+    1002.9,
+    1013.1,
+    1061.3,
+    1110.6,
+    1160.9
+   ]
+  },
+  "Net income": {
+   "Base": [
+    391.9,
+    643.3,
+    749.5,
+    343.2,
+    357.1,
+    386.7,
+    428.2,
+    491.4
+   ],
+   "Best": [
+    391.9,
+    643.3,
+    749.5,
+    362.9,
+    398.1,
+    451.8,
+    520.0,
+    612.7
+   ],
+   "Worse": [
+    391.9,
+    643.3,
+    749.5,
+    323.7,
+    316.8,
+    323.4,
+    339.6,
+    375.4
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "Revenue drops 18% in 2025 to $2.31bn and then grows about 5% a year.",
+  "Cash is used up in 2026, so the revolver draws $832m from 2026 to 2028 in the base case.",
+  "The worse case needs $962m of revolver by 2029."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2022 to 2029), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves rent per square foot, new homes and inflation together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver covers every shortfall, so cash never drops below zero in any case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  }
+ ],
+ "review_log": [
+  "Worse-case price and volume were built from the best case; they now flex the base case.",
+  "Exam information sheet hidden so only the solution is shown.",
+  "3 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would add an interest-cover check, because revolver interest grows while rent growth is modest.",
+ "downloads": {
+  "pdf": "files/etd-homes-model.pdf",
+  "video": "https://www.youtube.com/watch?v=eXhYtDYzCTI"
+ }
+}

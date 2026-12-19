@@ -1,0 +1,224 @@
+{
+ "slug": "storage-corp",
+ "name": "Storage Corporation",
+ "listing_name": "STORAGE",
+ "type": "Three-statement forecast",
+ "sector": "Self-storage",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "August 2025",
+ "units": "₦ millions",
+ "history": [
+  2015,
+  2016,
+  2017
+ ],
+ "forecast": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022
+ ],
+ "question": "How quickly does a self-storage operator build cash once new buildings are let, and does it need its revolver?",
+ "summary": "A five-year forecast for a storage business: buildings, lettable space and ground space drive revenue, with costs, working capital, tax timing and debt schedules.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Assumptions",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2018 to 2022, 5 years"
+  ],
+  [
+   "Units",
+   "₦ millions"
+  ],
+  [
+   "Scenario drivers",
+   "Price per square metre, new buildings and inflation"
+  ],
+  [
+   "Best and worse case",
+   "±10% on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "Revenue": {
+   "Base": [
+    1553.9,
+    1776.9,
+    1975.5,
+    2138.9,
+    2341.6,
+    2557.0,
+    2754.2,
+    2996.1
+   ],
+   "Best": [
+    1553.9,
+    1776.9,
+    1975.5,
+    2171.5,
+    2411.2,
+    2671.9,
+    2924.5,
+    3230.3
+   ],
+   "Worse": [
+    1553.9,
+    1776.9,
+    1975.5,
+    2126.7,
+    2316.8,
+    2516.5,
+    2692.5,
+    2911.3
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    307.2,
+    408.3,
+    468.8,
+    556.6,
+    674.6,
+    801.1,
+    910.8,
+    1054.9
+   ],
+   "Best": [
+    307.2,
+    408.3,
+    468.8,
+    560.3,
+    683.4,
+    819.3,
+    943.8,
+    1107.1
+   ],
+   "Worse": [
+    307.2,
+    408.3,
+    468.8,
+    558.1,
+    678.1,
+    804.8,
+    911.2,
+    1051.4
+   ]
+  },
+  "Net income": {
+   "Base": [
+    196.9,
+    266.8,
+    297.1,
+    270.9,
+    373.1,
+    484.0,
+    579.9,
+    699.5
+   ],
+   "Best": [
+    196.9,
+    266.8,
+    297.1,
+    273.2,
+    378.9,
+    496.4,
+    602.7,
+    735.9
+   ],
+   "Worse": [
+    196.9,
+    266.8,
+    297.1,
+    272.0,
+    375.8,
+    486.9,
+    580.5,
+    697.5
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "The revolver draws ₦56m in 2018 and is repaid in 2019; cash then builds to ₦918m by 2022.",
+  "EBITDA grows from ₦557m in 2018 to ₦1.05bn in 2022 in the base case.",
+  "The scenarios keep 2022 EBITDA between ₦1.05bn and ₦1.11bn because they flex cost inflation and price growth, not occupancy."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2015 to 2022), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves price per square metre, new buildings and inflation together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver covers every shortfall, so cash never drops below zero in any case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  }
+ ],
+ "review_log": [
+  "Accounts payable days were entered as 381 to 408 instead of 38.1 to 40.8, which put a $1.1bn payable on the 2018 balance sheet and inflated cash to $1.2bn.",
+  "Historical payable days divided the wrong way (showed 326 and 435 days instead of 38 and 40).",
+  "Tax was charged on 2018 profit in every year (absolute reference).",
+  "Ground-size share was typed into MODEL; it now links to ASSUMPTIONS.",
+  "4 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary tables were labelled for the wrong cases and two of them held the same best-case numbers; each table now shows the case it names.",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would add occupancy as a scenario driver, since it moves storage revenue more than price.",
+ "downloads": {
+  "pdf": "files/storage-corp-model.pdf",
+  "video": "https://www.youtube.com/watch?v=xuKXPeu1uXI"
+ }
+}

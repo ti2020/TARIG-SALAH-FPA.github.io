@@ -1,0 +1,61 @@
+# LinkedIn text: Cost Analyst
+
+Copy each block into the matching LinkedIn field.
+
+## Headline (max 220 characters)
+
+Cost Analyst | AFM | CMA | FMVA | IFRS · FP&A · Valuation | Portfolio of 17 FMI-standard models
+
+## About
+
+Cost Analyst and CMA who reviewed cost structures for 72 products across seven Egyptian governorates and lifted product-line margins by 7%. Advanced Financial Modeler (AFM) who builds dynamic cost and pricing models, with an IFRS and audit background that keeps the numbers reconciled.
+
+Portfolio: https://ti2020.github.io/TARIG-SALAH-FPA.github.io/
+
+Credentials: Advanced Financial Modeler (AFM) (Financial Modeling Institute), Certified Management Accountant (CMA) (IMA), Financial Modeling & Valuation Analyst (FMVA) (CFI), Commercial Banking & Credit Analyst (CBCA) (CFI), Financial Planning & Wealth Management (FPWM) (CFI), Data Analytics & Visualization Fundamentals (IMA), Investment Foundations Program (CFA Institute).
+
+## Experience entries
+
+### Treasury Officer, ALFAILAQ CO LTD (May 2026 – Present)
+
+• Joined as Accounts Payable Specialist in May 2026; promoted to Treasury Officer in Oct 2026.
+• Forecast cash flow and manage liquidity, aligning monthly payment schedules with AR collections to close operational cash gaps.
+• Track disbursements for capital projects (assets under construction) to keep budgets on plan.
+• Run monthly balance confirmations with major suppliers and reconcile ledger differences before any payment is released.
+• Calculate and post monthly accruals, prepayments (rent, software subscriptions) and recurring contract payments for an accurate close.
+
+### Founder, Lead AFM Instructor & Subject Matter Expert, Modeller Hub (Jan 2026 – Present)
+
+• Founded and teach an 8-week AFM exam-prep course built on the Financial Modeling Institute (FMI) standard.
+• Build the model live in Excel; students rebuild each schedule and pass my weekly review before moving on.
+• Designed a 6-month practice plan across 17 FMI exam and practice cases, supported by a private community and an AI teaching assistant.
+• Run free AFM workshops and webinars for finance professionals.
+
+### Senior Auditor, Forvis Mazars (Oct 2025 – Mar 2026)
+
+• Prepared IFRS financial statements for standalone and consolidated entities, ensuring full compliance and reporting accuracy.
+• Managed audit engagements from planning to completion, in line with auditing standards and firm policy.
+• Built standardised working papers adopted as the office's primary reference, speeding up documentation.
+• Evaluated internal controls and recommended improvements that reduced risk and improved efficiency.
+• Mentored junior auditors and presented findings and recommendations to management.
+
+### Financial Cost Analyst, Star Food Manufacturer Company (Oct 2024 – Nov 2025)
+
+• Improved product-line margins by 7% by building dynamic cost reports and identifying key performance variances.
+• Led financial analysis and cost-structure reviews for 72 products across Cairo and six other governorates, supporting strategic budgeting.
+• Built dynamic financial models to assess product feasibility and investment returns.
+• Enabled data-driven pricing through precise costing and margin analysis across production lines.
+• Reduced overhead and production waste through cross-functional cost controls and performance monitoring.
+
+## Skills to pin (top 3)
+
+- IFRS standalone & consolidated statements
+- Three-statement models (FMI standard)
+- Advanced Excel
+
+## Featured section
+
+- Portfolio website: https://ti2020.github.io/TARIG-SALAH-FPA.github.io/
+- Advanced Financial Modeler (AFM): https://credential.fminstitute.com/c5f070d0-f30d-4c3e-b9bd-1cbe155c338d#acc.j8JVqN46
+- Certified Management Accountant (CMA): https://www.linkedin.com/feed/update/urn:li:activity:7146048732164259842/
+- Financial Modeling & Valuation Analyst (FMVA): https://credentials.corporatefinanceinstitute.com/c5223df6-4e57-4950-826d-f01ea7a63693

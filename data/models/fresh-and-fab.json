@@ -1,0 +1,220 @@
+{
+ "slug": "fresh-and-fab",
+ "name": "Fresh & Fab",
+ "listing_name": "FRESH & FAB",
+ "type": "Three-statement forecast",
+ "sector": "Healthy juice maker",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "September 2025",
+ "units": "$ millions",
+ "history": [
+  2020,
+  2021,
+  2022
+ ],
+ "forecast": [
+  2023,
+  2024,
+  2025,
+  2026,
+  2027
+ ],
+ "question": "How much does a small juice maker earn and save over five years, and how much do the scenarios matter?",
+ "summary": "A five-year forecast for a juice producer with two bottle sizes, price and volume per product, ingredient costs per unit, and three integrated statements.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Assumptions",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2023 to 2027, 5 years"
+  ],
+  [
+   "Units",
+   "$ millions"
+  ],
+  [
+   "Scenario drivers",
+   "Price, volume and cost inflation"
+  ],
+  [
+   "Best and worse case",
+   "±23% on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026,
+   2027
+  ],
+  "Revenue": {
+   "Base": [
+    30.8,
+    33.8,
+    37.0,
+    38.9,
+    40.8,
+    42.6,
+    44.1,
+    45.6
+   ],
+   "Best": [
+    30.8,
+    33.8,
+    37.0,
+    39.3,
+    41.7,
+    43.9,
+    45.2,
+    46.6
+   ],
+   "Worse": [
+    30.8,
+    33.8,
+    37.0,
+    38.5,
+    40.0,
+    41.3,
+    42.5,
+    44.2
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    17.2,
+    20.4,
+    22.0,
+    22.5,
+    23.8,
+    24.8,
+    25.6,
+    26.2
+   ],
+   "Best": [
+    17.2,
+    20.4,
+    22.0,
+    22.9,
+    24.5,
+    25.7,
+    26.1,
+    26.5
+   ],
+   "Worse": [
+    17.2,
+    20.4,
+    22.0,
+    22.1,
+    23.1,
+    23.9,
+    24.5,
+    25.6
+   ]
+  },
+  "Net income": {
+   "Base": [
+    9.6,
+    11.4,
+    12.7,
+    7.3,
+    8.2,
+    8.7,
+    9.2,
+    9.6
+   ],
+   "Best": [
+    9.6,
+    11.4,
+    12.7,
+    7.6,
+    8.6,
+    9.4,
+    9.5,
+    9.8
+   ],
+   "Worse": [
+    9.6,
+    11.4,
+    12.7,
+    7.1,
+    7.7,
+    8.2,
+    8.5,
+    9.2
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "Revenue grows from $37m in 2022 to $46m in 2027 and EBITDA from $22m to $26m.",
+  "The company never needs its revolver; cash rises from $30m to $50m.",
+  "The scenarios are narrow: 2027 EBITDA ranges from $25.6m to $26.5m."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2020 to 2027), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves price, volume and cost inflation together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver covers every shortfall, so cash never drops below zero in any case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  }
+ ],
+ "review_log": [
+  "A heading linked to an outside workbook on another computer; it now reads this model's own scenario switch and the link is removed.",
+  "2 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would widen the scenarios to include an ingredient-price shock, which is the biggest real risk for a juice maker.",
+ "downloads": {
+  "pdf": "files/fresh-and-fab-model.pdf",
+  "video": "https://www.youtube.com/watch?v=PQ4peGM23p8"
+ }
+}

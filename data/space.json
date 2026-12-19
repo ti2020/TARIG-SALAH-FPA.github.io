@@ -1,0 +1,133 @@
+{
+ "_readme": "Space imagery for the site. Each model slug maps to a body in bodies. Images live in assets/space/<key>.jpg. All images are NASA imagery (public domain under NASA media guidelines); keep the credit when changing one. The monthly refresh may rotate scenes and add bodies here.",
+ "bodies": {
+  "mercury": {
+   "name": "Mercury",
+   "mission": "MESSENGER",
+   "credit": "NASA/JHUAPL/Carnegie Institution of Washington"
+  },
+  "venus": {
+   "name": "Venus",
+   "mission": "Magellan",
+   "credit": "NASA/JPL"
+  },
+  "earth": {
+   "name": "Earth",
+   "mission": "Suomi NPP · Blue Marble",
+   "credit": "NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring"
+  },
+  "moon": {
+   "name": "The Moon",
+   "mission": "Lunar Reconnaissance Orbiter",
+   "credit": "NASA Goddard Space Flight Center"
+  },
+  "mars": {
+   "name": "Mars",
+   "mission": "Viking",
+   "credit": "NASA/JPL/USGS"
+  },
+  "jupiter": {
+   "name": "Jupiter",
+   "mission": "Juno",
+   "credit": "NASA/JPL-Caltech/SwRI/MSSS"
+  },
+  "io": {
+   "name": "Io",
+   "mission": "Galileo",
+   "credit": "NASA/JPL/University of Arizona"
+  },
+  "europa": {
+   "name": "Europa",
+   "mission": "Galileo",
+   "credit": "NASA/JPL/DLR"
+  },
+  "ganymede": {
+   "name": "Ganymede",
+   "mission": "Galileo",
+   "credit": "NASA/JPL"
+  },
+  "callisto": {
+   "name": "Callisto",
+   "mission": "Galileo",
+   "credit": "NASA/JPL/DLR"
+  },
+  "saturn": {
+   "name": "Saturn",
+   "mission": "Cassini",
+   "credit": "NASA/JPL/Space Science Institute"
+  },
+  "titan": {
+   "name": "Titan",
+   "mission": "Cassini",
+   "credit": "NASA/JPL/University of Arizona/University of Idaho"
+  },
+  "enceladus": {
+   "name": "Enceladus",
+   "mission": "Cassini",
+   "credit": "NASA/JPL/Space Science Institute"
+  },
+  "uranus": {
+   "name": "Uranus",
+   "mission": "Voyager 2",
+   "credit": "NASA/JPL-Caltech"
+  },
+  "neptune": {
+   "name": "Neptune",
+   "mission": "Voyager 2",
+   "credit": "NASA/JPL"
+  },
+  "pluto": {
+   "name": "Pluto",
+   "mission": "New Horizons",
+   "credit": "NASA/JHUAPL/SwRI"
+  },
+  "ceres": {
+   "name": "Ceres",
+   "mission": "Dawn",
+   "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA"
+  }
+ },
+ "models": {
+  "henderson-manufacture": "jupiter",
+  "passion-paints": "mars",
+  "transatlantic": "earth",
+  "nudu-noodles": "saturn",
+  "blue-rose": "europa",
+  "pure-waves": "neptune",
+  "bnd": "mercury",
+  "etd-homes": "venus",
+  "farley": "io",
+  "fast-moving": "ganymede",
+  "fresh-and-fab": "titan",
+  "gators": "callisto",
+  "global-discount": "uranus",
+  "jkl": "enceladus",
+  "lnc": "ceres",
+  "parker": "moon",
+  "storage-corp": "pluto"
+ },
+ "scenes": {
+  "hero": {
+   "file": "carina.jpg",
+   "title": "Cosmic Cliffs, Carina Nebula",
+   "mission": "James Webb Space Telescope",
+   "credit": "NASA, ESA, CSA, STScI"
+  },
+  "career": {
+   "file": "iss-limb.jpg",
+   "title": "Earth's limb and the Moon",
+   "mission": "International Space Station, Expedition 37",
+   "credit": "NASA"
+  },
+  "contact": {
+   "file": "pillars.jpg",
+   "title": "Pillars of Creation",
+   "mission": "Hubble Space Telescope",
+   "credit": "NASA, ESA, Hubble Heritage Team (STScI/AURA)"
+  },
+  "moon": {
+   "file": "moon.jpg"
+  }
+ },
+ "refreshed": "2026-12-18"
+}

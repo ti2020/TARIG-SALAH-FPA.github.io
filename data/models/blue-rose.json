@@ -1,0 +1,221 @@
+{
+ "slug": "blue-rose",
+ "name": "Blue Rose",
+ "listing_name": "BLUE ROSE",
+ "type": "Three-statement forecast",
+ "sector": "Retail chain",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "August 2025",
+ "units": "$ millions",
+ "history": [
+  2022,
+  2023,
+  2024
+ ],
+ "forecast": [
+  2025,
+  2026,
+  2027,
+  2028,
+  2029
+ ],
+ "question": "How fast can a retail chain grow profit by opening new stores, and how much cash does it build?",
+ "summary": "A five-year store-roll-out forecast: new stores each year, sales per store, cost per store and SG&A, tied into three statements with debt and equity schedules.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Assumptions",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2025 to 2029, 5 years"
+  ],
+  [
+   "Units",
+   "$ millions"
+  ],
+  [
+   "Scenario drivers",
+   "New stores, sales per store and cost inflation"
+  ],
+  [
+   "Best and worse case",
+   "±28% on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2022,
+   2023,
+   2024,
+   2025,
+   2026,
+   2027,
+   2028,
+   2029
+  ],
+  "Revenue": {
+   "Base": [
+    2330.8,
+    2650.3,
+    2963.2,
+    3157.6,
+    3374.0,
+    3564.8,
+    3764.0,
+    3972.0
+   ],
+   "Best": [
+    2330.8,
+    2650.3,
+    2963.2,
+    3212.3,
+    3494.3,
+    3745.6,
+    4011.1,
+    4291.5
+   ],
+   "Worse": [
+    2330.8,
+    2650.3,
+    2963.2,
+    3103.3,
+    3256.1,
+    3389.5,
+    3527.2,
+    3669.2
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    460.9,
+    597.5,
+    703.3,
+    1007.8,
+    1123.1,
+    1222.9,
+    1328.0,
+    1438.6
+   ],
+   "Best": [
+    460.9,
+    597.5,
+    703.3,
+    1034.8,
+    1185.4,
+    1317.6,
+    1458.6,
+    1609.0
+   ],
+   "Worse": [
+    460.9,
+    597.5,
+    703.3,
+    980.9,
+    1062.1,
+    1131.6,
+    1203.7,
+    1278.5
+   ]
+  },
+  "Net income": {
+   "Base": [
+    295.4,
+    385.1,
+    445.6,
+    692.4,
+    790.5,
+    877.0,
+    966.8,
+    1061.1
+   ],
+   "Best": [
+    295.4,
+    385.1,
+    445.6,
+    713.0,
+    838.0,
+    949.2,
+    1066.9,
+    1191.9
+   ],
+   "Worse": [
+    295.4,
+    385.1,
+    445.6,
+    672.0,
+    744.0,
+    807.2,
+    871.6,
+    938.1
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "EBITDA rises from $703m in 2024 to $1.44bn in 2029 in the base case as new stores open.",
+  "The company never needs its revolver; cash grows to $2.59bn by 2029.",
+  "Best and worse cases put 2029 EBITDA between $1.28bn and $1.61bn."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2022 to 2029), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves new stores, sales per store and cost inflation together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver covers every shortfall, so cash never drops below zero in any case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  }
+ ],
+ "review_log": [
+  "Income statement SG&A was locked to the 2025 figure for every year; it now follows the SG&A schedule.",
+  "Worse-case third driver was built from the best case; it now flexes the base case.",
+  "2 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would add a use for the surplus cash, such as buybacks or faster debt repayment, so the balance sheet does not hold $2.6bn idle.",
+ "downloads": {
+  "pdf": "files/blue-rose-model.pdf",
+  "video": "https://www.youtube.com/watch?v=bVJAETY12gw"
+ }
+}

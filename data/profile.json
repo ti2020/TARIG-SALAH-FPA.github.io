@@ -1,0 +1,161 @@
+{
+  "_readme": "SINGLE SOURCE OF TRUTH. Edit this file only, then run: python3 tools/build.py. It regenerates the CV, the one-page resume and the LinkedIn text for every target role. Any item with \"hidden\": true is kept here but left out of every output until you fill it in and remove that flag.",
+
+  "person": {
+    "name": "Tarig Salah Elmubark",
+    "name_display": "TARIG SALAH ELMUBARK",
+    "location": "Riyadh, Saudi Arabia",
+    "phone": "+966 50 114 7273",
+    "whatsapp": "https://wa.me/966501147273",
+    "telegram": "",
+    "_telegram_note": "Add the Telegram username (without @) once it exists; it then appears on the site and CVs. Empty = hidden.",
+    "email": "Tarig.Salah@outlook.com",
+    "linkedin": "https://www.linkedin.com/in/tarig97",
+    "linkedin_label": "linkedin.com/in/tarig97",
+    "portfolio": "https://ti2020.github.io/TARIG-SALAH-FPA.github.io/",
+    "portfolio_label": "ti2020.github.io/TARIG-SALAH-FPA.github.io",
+    "credentials_line": "AFM · CMA · FMVA"
+  },
+
+  "default_target": "financial-modeler",
+
+  "targets": {
+    "financial-modeler": {
+      "title": "Financial Modeler",
+      "summary": "Financial Modeler and one of only four Advanced Financial Modelers (AFM) recognised by the Financial Modeling Institute in Sudan. CMA and FMVA holder with an IFRS and audit foundation, which means the models I build tie out to the statements. Founder of Modeller Hub, an AFM exam-prep course, and Treasury Officer in Riyadh. I design three-statement forecasts, scenario and sensitivity analysis, and investment cases that management can use to decide, and I have a public portfolio of 17 FMI-standard models.",
+      "skills_first": ["modeling", "finance", "tools"]
+    },
+    "fpa": {
+      "title": "Financial Planning & Analysis",
+      "summary": "FP&A professional, CMA and Advanced Financial Modeler (AFM). Delivered a 7% product-line margin improvement across 72 products through cost reporting and variance analysis, built IFRS standalone and consolidated statements in audit, and now runs cash-flow forecasting and liquidity planning as a Treasury Officer in Riyadh. I turn budgets, forecasts and variances into clear decisions for management.",
+      "skills_first": ["finance", "modeling", "tools"]
+    },
+    "financial-analyst": {
+      "title": "Financial Analyst",
+      "summary": "Financial Analyst, CMA and Advanced Financial Modeler (AFM), one of four recognised by FMI in Sudan. Drove a 7% margin improvement through cost control and performance analysis, has built IFRS financial statements for standalone and consolidated entities, and now runs treasury and cash-flow forecasting in Riyadh. I turn complex financial data into insight management can act on.",
+      "skills_first": ["finance", "modeling", "tools"]
+    },
+    "cost-analyst": {
+      "title": "Cost Analyst",
+      "summary": "Cost Analyst and CMA who reviewed cost structures for 72 products across seven Egyptian governorates and lifted product-line margins by 7%. Advanced Financial Modeler (AFM) who builds dynamic cost and pricing models, with an IFRS and audit background that keeps the numbers reconciled.",
+      "skills_first": ["finance", "modeling", "tools"]
+    },
+    "budget-specialist": {
+      "title": "Budget Specialist",
+      "summary": "Budget and forecasting specialist, CMA and Advanced Financial Modeler (AFM). Supported strategic budgeting for 72 products and lifted margins by 7% through variance analysis and cost control. Builds driver-based budget and forecast models that tie to IFRS statements.",
+      "skills_first": ["finance", "modeling", "tools"]
+    },
+    "credit-risk": {
+      "title": "Credit Risk Analyst",
+      "summary": "Credit and financial analyst holding the CBCA, CMA and Advanced Financial Modeler (AFM) credentials. Builds cash-flow and debt-capacity models with scenario analysis, and reads financial statements with an auditor's eye from IFRS reporting work at Forvis Mazars.",
+      "skills_first": ["modeling", "finance", "tools"]
+    },
+    "finance-controller": {
+      "title": "Finance Controller",
+      "summary": "Finance professional with IFRS reporting, audit and cost-control experience. Treasury Officer in Riyadh managing cash flow, liquidity and payables; previously a Senior Auditor at Forvis Mazars preparing standalone and consolidated statements, and a Financial Cost Analyst who lifted product margins by 7%. CMA and Advanced Financial Modeler (AFM) focused on strong controls and reliable reporting.",
+      "skills_first": ["finance", "modeling", "tools"]
+    }
+  },
+
+  "experience": [
+    {
+      "company": "ALFAILAQ CO LTD",
+      "logo": "assets/logos/alfailaq.png",
+      "role": "Treasury Officer",
+      "location": "Riyadh, Saudi Arabia",
+      "start": "May 2026",
+      "end": "Present",
+      "bullets": [
+        "Joined as Accounts Payable Specialist in May 2026; promoted to Treasury Officer in Oct 2026.",
+        "Forecast cash flow and manage liquidity, aligning monthly payment schedules with AR collections to close operational cash gaps.",
+        "Track disbursements for capital projects (assets under construction) to keep budgets on plan.",
+        "Run monthly balance confirmations with major suppliers and reconcile ledger differences before any payment is released.",
+        "Calculate and post monthly accruals, prepayments (rent, software subscriptions) and recurring contract payments for an accurate close."
+      ],
+      "resume_bullets": [0, 1, 2]
+    },
+    {
+      "company": "Modeller Hub",
+      "logo": "assets/logos/modeller-hub.png",
+      "role": "Founder, Lead AFM Instructor & Subject Matter Expert",
+      "location": "Remote",
+      "start": "Jan 2026",
+      "end": "Present",
+      "bullets": [
+        "Founded and teach an 8-week AFM exam-prep course built on the Financial Modeling Institute (FMI) standard.",
+        "Build the model live in Excel; students rebuild each schedule and pass my weekly review before moving on.",
+        "Designed a 6-month practice plan across 17 FMI exam and practice cases, supported by a private community and an AI teaching assistant.",
+        "Run free AFM workshops and webinars for finance professionals."
+      ],
+      "resume_bullets": [0, 1]
+    },
+    {
+      "company": "Forvis Mazars",
+      "logo": "assets/logos/forvis-mazars.svg",
+      "role": "Senior Auditor",
+      "location": "Kuwait (remote)",
+      "start": "Oct 2025",
+      "end": "Mar 2026",
+      "bullets": [
+        "Prepared IFRS financial statements for standalone and consolidated entities, ensuring full compliance and reporting accuracy.",
+        "Managed audit engagements from planning to completion, in line with auditing standards and firm policy.",
+        "Built standardised working papers adopted as the office's primary reference, speeding up documentation.",
+        "Evaluated internal controls and recommended improvements that reduced risk and improved efficiency.",
+        "Mentored junior auditors and presented findings and recommendations to management."
+      ],
+      "resume_bullets": [0, 2]
+    },
+    {
+      "company": "Star Food Manufacturer Company",
+      "logo": "assets/logos/star-food.png",
+      "role": "Financial Cost Analyst",
+      "location": "Cairo, Egypt",
+      "start": "Oct 2024",
+      "end": "Nov 2025",
+      "bullets": [
+        "Improved product-line margins by 7% by building dynamic cost reports and identifying key performance variances.",
+        "Led financial analysis and cost-structure reviews for 72 products across Cairo and six other governorates, supporting strategic budgeting.",
+        "Built dynamic financial models to assess product feasibility and investment returns.",
+        "Enabled data-driven pricing through precise costing and margin analysis across production lines.",
+        "Reduced overhead and production waste through cross-functional cost controls and performance monitoring."
+      ],
+      "resume_bullets": [0, 1]
+    }
+  ],
+
+  "education": [
+    {
+      "school": "Sudan University of Science and Technology",
+      "degree": "Bachelor's in Accounting and Finance (Major: Accounting, Minor: Finance)",
+      "start": "2015",
+      "end": "2020"
+    }
+  ],
+
+  "certifications": [
+    {"name": "Advanced Financial Modeler (AFM)", "issuer": "Financial Modeling Institute", "url": "https://credential.fminstitute.com/c5f070d0-f30d-4c3e-b9bd-1cbe155c338d#acc.j8JVqN46", "extra_label": "Alumni listing", "extra_url": "https://fminstitute.com/alumni/?s=Tarig+Salah&post_type=alumni", "featured": true},
+    {"name": "Chartered Financial Modeler (CFM)", "issuer": "Financial Modeling Institute", "status": "Candidate", "hidden": true},
+    {"name": "Certified Management Accountant (CMA)", "issuer": "IMA", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7146048732164259842/", "featured": true},
+    {"name": "Financial Modeling & Valuation Analyst (FMVA)", "issuer": "CFI", "url": "https://credentials.corporatefinanceinstitute.com/c5223df6-4e57-4950-826d-f01ea7a63693", "featured": true},
+    {"name": "Commercial Banking & Credit Analyst (CBCA)", "issuer": "CFI", "url": "https://credentials.corporatefinanceinstitute.com/0076c326-a060-40b8-b28c-6542234c6e0d#acc.ngfPTukh"},
+    {"name": "Financial Planning & Wealth Management (FPWM)", "issuer": "CFI", "url": "https://credentials.corporatefinanceinstitute.com/a6d2caf0-ff85-40d7-8fff-0bdc37853887#acc.YdRhkFtf"},
+    {"name": "Data Analytics & Visualization Fundamentals", "issuer": "IMA", "url": "https://www.credly.com/badges/5ca7329c-c6f6-4b18-b2be-eac58d8fc09b"},
+    {"name": "Investment Foundations Program", "issuer": "CFA Institute", "url": "https://basno.com/d3lg2pit"}
+  ],
+
+  "skills": {
+    "modeling": {"label": "Financial modeling", "items": ["Three-statement models (FMI standard)", "Scenario & sensitivity analysis", "Valuation & investment appraisal", "Debt & cash-flow modeling"]},
+    "finance": {"label": "Finance & reporting", "items": ["IFRS standalone & consolidated statements", "Budgeting & forecasting", "Cost control", "Variance & margin analysis", "Internal controls"]},
+    "tools": {"label": "Tools", "items": ["Advanced Excel", "ERP systems", "Data analytics & visualization"]}
+  },
+
+  "awards": [
+    "One of four Advanced Financial Modelers recognised by the Financial Modeling Institute in Sudan.",
+    "Scholarships: IMA CMA Scholarship, CFI Scholarship (ALX Africa), FMI AFM Scholarship."
+  ],
+
+  "portfolio": {
+    "models_file": "models.json",
+    "blurb": "17 FMI-standard financial models with forecasts, scenarios and summary dashboards"
+  }
+}

@@ -1,0 +1,211 @@
+{
+ "slug": "jkl",
+ "name": "JKL Company",
+ "listing_name": "JKL",
+ "type": "Three-statement forecast",
+ "sector": "Logistics",
+ "standard": "FMI Advanced Financial Modeler (AFM) case",
+ "built": "October 2025",
+ "units": "$ millions",
+ "history": [
+  2022,
+  2023
+ ],
+ "forecast": [
+  2024,
+  2025,
+  2026,
+  2027,
+  2028
+ ],
+ "question": "Can a logistics company add warehouses from its own cash, and when does the revolver step in?",
+ "summary": "A five-year forecast for a warehouse operator: new buildings and space per building drive revenue; costs, capex and debt schedules complete three statements.",
+ "sheets": [
+  {
+   "name": "Cover",
+   "role": "Purpose, author, date"
+  },
+  {
+   "name": "Assumptions",
+   "role": "Inputs: prices, costs, tax, interest, working-capital days, capex"
+  },
+  {
+   "name": "Scenarios",
+   "role": "One switch: base, best and worse cases"
+  },
+  {
+   "name": "Model",
+   "role": "Revenue and cost build, three statements, debt, revolver and equity schedules"
+  },
+  {
+   "name": "Summary",
+   "role": "Revenue, EBITDA and net income for all three cases"
+  }
+ ],
+ "assumptions": [
+  [
+   "Forecast",
+   "2024 to 2028, 5 years"
+  ],
+  [
+   "Units",
+   "$ millions"
+  ],
+  [
+   "Scenario drivers",
+   "New buildings, cost inflation and price"
+  ],
+  [
+   "Best and worse case",
+   "±25% on the base case"
+  ],
+  [
+   "Funding gap",
+   "Covered by a revolving credit line"
+  ]
+ ],
+ "series": {
+  "years": [
+   2022,
+   2023,
+   2024,
+   2025,
+   2026,
+   2027,
+   2028
+  ],
+  "Revenue": {
+   "Base": [
+    275.4,
+    286.3,
+    300.8,
+    315.8,
+    339.1,
+    363.4,
+    388.7
+   ],
+   "Best": [
+    275.4,
+    286.3,
+    310.0,
+    334.9,
+    368.9,
+    404.8,
+    442.4
+   ],
+   "Worse": [
+    275.4,
+    286.3,
+    291.7,
+    297.1,
+    310.3,
+    323.8,
+    337.7
+   ]
+  },
+  "EBITDA": {
+   "Base": [
+    133.6,
+    140.7,
+    146.3,
+    155.6,
+    170.4,
+    185.9,
+    202.1
+   ],
+   "Best": [
+    133.6,
+    140.7,
+    153.7,
+    171.1,
+    194.8,
+    220.1,
+    246.9
+   ],
+   "Worse": [
+    133.6,
+    140.7,
+    138.9,
+    140.6,
+    147.1,
+    153.8,
+    160.7
+   ]
+  },
+  "Net income": {
+   "Base": [
+    37.8,
+    36.0,
+    42.8,
+    50.2,
+    60.6,
+    71.5,
+    82.9
+   ],
+   "Best": [
+    37.8,
+    36.0,
+    47.6,
+    60.2,
+    76.5,
+    94.0,
+    112.8
+   ],
+   "Worse": [
+    37.8,
+    36.0,
+    38.1,
+    40.4,
+    45.3,
+    50.1,
+    54.9
+   ]
+  }
+ },
+ "headline_chart": "EBITDA",
+ "findings": [
+  "EBITDA rises from $141m in 2023 to $202m in 2028 in the base case.",
+  "Cash is used up by 2027, so the revolver draws $10m in 2027.",
+  "The best case adds more new buildings and lifts 2028 EBITDA to $247m."
+ ],
+ "checks": [
+  {
+   "status": "pass",
+   "name": "Balance sheet balances",
+   "detail": "Assets equal liabilities plus equity in every year and every scenario (2022 to 2028), recalculated after the fixes."
+  },
+  {
+   "status": "pass",
+   "name": "One scenario switch",
+   "detail": "A single input moves new buildings, cost inflation and price together, so cases cannot be mixed."
+  },
+  {
+   "status": "pass",
+   "name": "Inputs kept apart",
+   "detail": "Forecast columns of the Model sheet checked cell by cell; numbers that had been typed in now link to Assumptions."
+  },
+  {
+   "status": "pass",
+   "name": "Cash never negative",
+   "detail": "The revolver covers every shortfall, so cash never drops below zero in any case."
+  },
+  {
+   "status": "pass",
+   "name": "Summary matches the model",
+   "detail": "Summary tables for all three cases agree with the recalculated model."
+  }
+ ],
+ "review_log": [
+  "Best-case cost row only flexed the first year (relative reference).",
+  "Best and worse new-building counts were fixed to the 2024 figure and the worse case was built from the best case; both now follow the base plan year by year.",
+  "A heading linked to an outside workbook; it now reads this model's own scenario switch and the link is removed.",
+  "1 label typos corrected (for example Freight, EBITDA, Goodwill, your name on the cover).",
+  "Summary sheet tables for base, best and worse cases refreshed from the corrected model.",
+  "Scenario switch saved on the base case."
+ ],
+ "improve": "Next I would link new buildings to capex directly, so the timing of spending and revenue stay in step.",
+ "downloads": {
+  "pdf": "files/jkl-model.pdf",
+  "video": "https://www.youtube.com/watch?v=c1482vXpljo"
+ }
+}
