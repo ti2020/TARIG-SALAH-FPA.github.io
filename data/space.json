@@ -120,14 +120,14 @@
    "credit": "NASA"
   },
   "contact": {
-   "file": "pillars.jpg",
-   "title": "Pillars of Creation",
-   "mission": "Hubble Space Telescope",
-   "credit": "NASA, ESA, Hubble Heritage Team (STScI/AURA)"
+   "file": "artemis2-crescent.jpg",
+   "title": "Crescent Moon after the lunar flyby",
+   "mission": "Artemis II, Orion spacecraft",
+   "credit": "NASA"
   },
   "moon": {
    "file": "moon.jpg"
   }
  },
- "refreshed": "2026-12-18"
+ "refreshed": "2027-01-01"
 }
